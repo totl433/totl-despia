@@ -63,6 +63,7 @@ import {
 } from '../components/gameCentre/PlayersFeedCard';
 import FeedScrollTopButton from '../components/gameCentre/FeedScrollTopButton';
 import { INSIGHTS_FEED_CARD, InsightsFeedBackground, InsightsFeedCardHeader } from '../components/gameCentre/InsightsFeedCard';
+import { MATCH_DAY_CARD, MatchDayCountdown, MatchDayCrestRow, MatchDayFeedBackground, MatchDayFeedCardHeader } from '../components/gameCentre/MatchDayFeedCard';
 import { useLeaguesMissingPicks } from '../hooks/useLeaguesMissingPicks';
 import GameCentreInvitePinnedCard from '../components/gameCentre/GameCentreInvitePinnedCard';
 import GameweekAdvanceTransition from '../components/transitions/GameweekAdvanceTransition';
@@ -602,11 +603,16 @@ function FeedCardView({
   const playersCard = isPlayersFeedItem(item);
   const playersButton = playersCard && !!item.link && (item.kind === 'players-ready' || item.kind === 'players-nudge');
   const insightsCard = isInsightsFeedItem(item);
-  const onDark = youWin || item.kind === 'round-up' || fixturesCard || playersCard || insightsCard;
+  // M02 Here We Go (Figma 496:63395): orange, crests of the top teams, no footer. M01 Starting soon shares the
+  // style with a countdown in place of the crests: it hands over to M02, never both.
+  const matchDayCard = item.kind === 'opener' || item.kind === 'waiting';
+  const onDark = youWin || item.kind === 'round-up' || fixturesCard || playersCard || insightsCard || matchDayCard;
   const shell = playersCard
     ? { backgroundColor: PLAYERS_FEED_CARD.background }
     : insightsCard
     ? { backgroundColor: INSIGHTS_FEED_CARD.background }
+    : matchDayCard
+    ? { backgroundColor: MATCH_DAY_CARD.background }
     : fixturesCard
     ? { backgroundColor: FIXTURES_CARD.background }
     : youWin
@@ -663,8 +669,8 @@ function FeedCardView({
 
   const header = gameCentreCardHeader(item);
   const content: React.ReactNode[] = [];
-  // Insights cards carry their line in the header (Figma 415:92300).
-  if (header.body && !insightsCard) {
+  // Insights and Match day cards carry their line in the header (Figma 415:92300, 496:63395).
+  if (header.body && !insightsCard && !matchDayCard) {
     content.push(
       <MixedText key="body" style={{ fontSize: 16, lineHeight: 21, marginBottom: 12, color: onDark ? 'rgba(255,255,255,0.88)' : t.color.text }}>
         {header.body}
@@ -691,6 +697,9 @@ function FeedCardView({
         ))}
       </View>
     );
+  }
+  if (matchDayCard && item.topTeams?.length) {
+    content.push(<MatchDayCrestRow key="crests" codes={item.topTeams} />);
   }
   if (fixturesCard) {
     // Figma 390:88272: 28pt from the last game to the reactions; the card's gap gives 16.
@@ -798,16 +807,7 @@ function FeedCardView({
     );
   }
   if (item.kind === 'waiting') {
-    content.push(
-      <View key="waiting">
-        <TotlText style={{ fontSize: 11, fontWeight: '800', letterSpacing: 0.5, color: t.color.muted, marginBottom: 2 }}>
-          FIRST TEAMS IN
-        </TotlText>
-        <TotlText style={{ fontSize: 16, lineHeight: 20, fontWeight: '700', color: t.color.text, fontVariant: ['tabular-nums'] }}>
-          {item.stamp || item.timeLabel}
-        </TotlText>
-      </View>
-    );
+    content.push(<MatchDayCountdown key="waiting" value={item.stamp || item.timeLabel} />);
   }
 
   const everyoneInCard = !!item.everyoneIn && item.everyoneIn.faces.length >= 2 && !!item.link;
@@ -843,12 +843,14 @@ function FeedCardView({
   ) : (
     <GameCentreCard
       backgroundColor={shell.backgroundColor}
-      background={playersCard ? <PlayersFeedBackground /> : insightsCard ? <InsightsFeedBackground /> : undefined}
+      background={playersCard ? <PlayersFeedBackground /> : insightsCard ? <InsightsFeedBackground /> : matchDayCard ? <MatchDayFeedBackground /> : undefined}
       gap={playersCard ? 24 : fixturesCard ? 16 : undefined}
       paddingBottom={playersCard ? (playersButton ? 0 : 16) : undefined}
       header={
         insightsCard ? (
           <InsightsFeedCardHeader title={header.title} body={header.subtitle ?? header.body} />
+        ) : matchDayCard ? (
+          <MatchDayFeedCardHeader title={header.title} body={header.subtitle ?? header.body} />
         ) : fixturesCard ? (
           <FixturesCardHeader season={item.season ?? ''} title={header.title} line={header.subtitle} />
         ) : playersCard ? (
@@ -874,7 +876,7 @@ function FeedCardView({
         )
       }
       footer={
-        insightsCard ? null : playersCard ? (
+        insightsCard || matchDayCard ? null : playersCard ? (
           playersButton ? (
             <GameCentreCardButton tone="white" label={item.link!.label} onPress={() => onOpen(item)} />
           ) : canReact ? (
