@@ -26,8 +26,9 @@ import {
   winnerShoutItems,
 } from './derivedFeed';
 import type { LeagueTableSnap } from './feed';
+import type { SeasonStatFacts } from './seasonStatFacts';
 import { scoreSheetVerdict } from './copyBank';
-import { firstWinnerSlot, leftoverQuietSlots, nextWinnerSlot, scheduleStatMoments, scheduleWinnerShouts } from './shoutOutSlots';
+import { MAX_STATS_PER_GW, firstWinnerSlot, leftoverQuietSlots, nextWinnerSlot, scheduleStatMoments, scheduleWinnerShouts } from './shoutOutSlots';
 
 const KO = Date.parse('2026-10-24T14:00:00Z');
 
@@ -295,18 +296,19 @@ describe('season stat cards', () => {
   const deadline = Date.parse('2026-10-24T12:45:00');
 
   it('quotes season facts, never the current gameweek', () => {
-    const items = statMomentItems({
-      seasonStats,
-      lastFtMs: null,
-      deadlineMs: deadline,
-      gwOpenMs: gwOpen,
-      nowMs: deadline - 3_600_000,
-    });
-    expect(items.find((item) => item.id === 'stat:draws')?.body).toMatch(/29 percent|this season/);
-    expect(items.find((item) => item.id === 'stat:away')?.body).toMatch(/31 percent|away/);
-    expect(items.find((item) => item.id === 'stat:missed')?.body).toContain('this season');
-    expect(items.find((item) => item.id === 'stat:easiest')?.body).toContain('this season');
-    expect(items.find((item) => item.id === 'stat:late')?.body).toMatch(/this season|90 plus|late/);
+    const only = (keep: Partial<SeasonStatFacts>) =>
+      statMomentItems({
+        seasonStats: { sampleSize: seasonStats.sampleSize, drawPct: null, awayPct: null, mostMissed: null, easiest: null, lastMinuteHero: null, ...keep },
+        lastFtMs: null,
+        deadlineMs: deadline,
+        gwOpenMs: gwOpen,
+        nowMs: deadline - 3_600_000,
+      })[0]?.body;
+    expect(only({ drawPct: seasonStats.drawPct })).toMatch(/29 percent|this season/);
+    expect(only({ awayPct: seasonStats.awayPct })).toMatch(/31 percent|away/);
+    expect(only({ mostMissed: seasonStats.mostMissed })).toContain('this season');
+    expect(only({ easiest: seasonStats.easiest })).toContain('this season');
+    expect(only({ lastMinuteHero: seasonStats.lastMinuteHero })).toMatch(/this season|90 plus|late/);
   });
 
   it('spreads open-week cards across leftover quiet slots', () => {
@@ -318,8 +320,8 @@ describe('season stat cards', () => {
       nowMs: deadline - 3_600_000,
     });
     const times = items.map((item) => item.sortAt);
-    expect(times).toHaveLength(5);
-    expect(new Set(times).size).toBe(5);
+    expect(times).toHaveLength(MAX_STATS_PER_GW);
+    expect(new Set(times).size).toBe(MAX_STATS_PER_GW);
     expect(times[1]! - times[0]!).toBeGreaterThanOrEqual(12 * 3_600_000);
     expect(items[0]?.id).toBe('stat:draws');
     expect(items[1]?.id).toBe('stat:away');
@@ -335,11 +337,23 @@ describe('season stat cards', () => {
       reservedMs: [winnerAt],
       nowMs: lastFt + 6 * 24 * 3_600_000,
     });
-    expect(items.map((item) => item.id).slice(0, 3)).toEqual(['stat:missed', 'stat:easiest', 'stat:late']);
+    expect(items.map((item) => item.id)).toEqual(['stat:missed', 'stat:easiest']);
     expect(items[0]?.sortAt).toBeGreaterThan(winnerAt);
     expect(items[0]?.body).toContain('Sunderland');
     expect(items[1]?.body).toContain('Man City');
-    expect(items[2]?.body).toContain('Liverpool');
+  });
+
+  it('caps a gameweek at MAX_STATS_PER_GW across prediction week and after full time', () => {
+    const lastFt = Date.parse('2026-10-26T17:00:00');
+    const items = statMomentItems({
+      seasonStats,
+      lastFtMs: lastFt,
+      deadlineMs: deadline,
+      gwOpenMs: gwOpen,
+      nowMs: lastFt + 6 * 24 * 3_600_000,
+    });
+    expect(items).toHaveLength(MAX_STATS_PER_GW);
+    expect(items.map((item) => item.id)).toEqual(['stat:draws', 'stat:away']);
   });
 });
 
@@ -400,7 +414,7 @@ describe('shout-out slots', () => {
       reservedMs: winners.map((slot) => slot.at),
       available: ['missed', 'easiest', 'late', 'draws', 'away'],
     });
-    expect(stats.map((slot) => slot.kind).slice(0, 3)).toEqual(['missed', 'easiest', 'late']);
+    expect(stats.map((slot) => slot.kind)).toEqual(['missed', 'easiest']);
     expect(stats[0]?.at).toBe(leftover[0]);
   });
 });
