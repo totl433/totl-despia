@@ -12,6 +12,7 @@ import {
   kickoffCopy,
   liveCopy,
   openerCopy,
+  type OpenerFirstMatch,
   pickCopy,
   startingSoonCopy,
   type CopyVersion,
@@ -133,6 +134,8 @@ export type FeedItem = {
   title: string;
   body: string;
   personal?: string | null;
+  /** M02: the league's top teams by code, 1st first (Figma 496:63395). */
+  topTeams?: string[];
   standings?: LeagueStandingLine[] | null;
   /** GW, month, and season places on one line. */
   boards?: FeedBoard[] | null;
@@ -380,6 +383,44 @@ export function fixtureSides(fixture: Fixture) {
     crest: fixture[`${which}_crest`] ?? null,
   });
   return { home: side('home'), away: side('away') };
+}
+
+/** M02's badge row: team codes by league position, 1st first, at most `limit`. */
+export function topTeamCodes(positions: Record<string, number> | null | undefined, limit = 10): string[] {
+  return Object.entries(positions ?? {})
+    .filter(([, place]) => Number.isFinite(place) && place > 0)
+    .sort((a, b) => a[1] - b[1] || a[0].localeCompare(b[0]))
+    .slice(0, limit)
+    .map(([code]) => code);
+}
+
+/** M01's countdown: "2d 4h" a day or more out, else the usual "2h 08m 30s". */
+export function waitingCountdown(ms: number): string {
+  const hours = Math.floor(ms / 3_600_000);
+  if (hours >= 24) return `${Math.floor(hours / 24)}d ${hours % 24}h`;
+  return formatCountdownShort(ms);
+}
+
+/** "today", "tomorrow" or the weekday of `ms`, in the phone's time zone, seen from `nowMs`. */
+export function kickoffDayLabel(ms: number, nowMs: number): string {
+  const day = (value: number) => {
+    const d = new Date(value);
+    return new Date(d.getFullYear(), d.getMonth(), d.getDate()).getTime();
+  };
+  const days = Math.round((day(ms) - day(nowMs)) / 86_400_000);
+  if (days <= 0) return 'today';
+  if (days === 1) return 'tomorrow';
+  return new Date(ms).toLocaleDateString('en-GB', { weekday: 'long' });
+}
+
+/** M02's first match: earliest kick-off, lowest fixture index on a tie. */
+export function openerFirstMatch(fixtures: Fixture[]): OpenerFirstMatch | null {
+  const first = fixtures
+    .filter((fixture) => kickoffMs(fixture) !== null)
+    .sort((a, b) => kickoffMs(a)! - kickoffMs(b)! || a.fixture_index - b.fixture_index)[0];
+  if (!first) return null;
+  const sides = fixtureSides(first);
+  return { match: `${sides.home.name} v ${sides.away.name}`, time: fixtureKickoffTimeLabel(first.kickoff_time) };
 }
 
 function matchLabel(fixture: Fixture): string {
@@ -868,7 +909,7 @@ export function buildMatchFeed(input: {
   if (first !== null && nowMs < first && !hereWeGoReady) {
     const teamsAt = first - lineupLeadMs;
     const msToTeams = teamsAt - nowMs;
-    const countdown = msToTeams > 0 ? formatCountdownShort(msToTeams) : 'any second';
+    const countdown = msToTeams > 0 ? waitingCountdown(msToTeams) : 'any second';
     return [
       {
         id: 'waiting',
@@ -878,7 +919,8 @@ export function buildMatchFeed(input: {
         kind: 'waiting',
         eyebrow: `Gameweek ${gw}`,
         ...(() => {
-          const waiting = pickCopy(startingSoonCopy(gw), `waiting:${gw}`);
+          const opener = openerFirstMatch(fixtures);
+          const waiting = pickCopy(startingSoonCopy(gw, opener ? { ...opener, when: kickoffDayLabel(first, nowMs) } : null), `waiting:${gw}`);
           return { title: waiting.title, body: waiting.line };
         })(),
       },
@@ -933,8 +975,8 @@ export function buildMatchFeed(input: {
       const id = post.id.slice(prefix.length);
       const stamp = clockStamp(at, '');
       if (post.kind === 'opener') {
-        const opener = pickCopy(openerCopy(gw), id);
-        out.push({ id, sortAt: at, timeLabel: stamp, stamp, kind: 'opener', eyebrow: 'Match Center', title: opener.title, body: opener.line });
+        const opener = pickCopy(openerCopy(gw, openerFirstMatch(fixtures)), id);
+        out.push({ id, sortAt: at, timeLabel: stamp, stamp, kind: 'opener', eyebrow: 'Match Center', title: opener.title, body: opener.line, topTeams: topTeamCodes(input.teamPositions) });
         continue;
       }
       const fixture = post.fixture_index != null ? byIndex.get(post.fixture_index) : undefined;
@@ -1138,8 +1180,9 @@ export function buildMatchFeed(input: {
         stamp: firstTeams.stamp,
         kind: 'opener',
         eyebrow: 'Match Center',
-        title: pickCopy(openerCopy(gw), `gw-open:${gw}`).title,
-        body: pickCopy(openerCopy(gw), `gw-open:${gw}`).line,
+        title: pickCopy(openerCopy(gw, openerFirstMatch(fixtures)), `gw-open:${gw}`).title,
+        body: pickCopy(openerCopy(gw, openerFirstMatch(fixtures)), `gw-open:${gw}`).line,
+        topTeams: topTeamCodes(input.teamPositions),
       });
     }
 
@@ -1867,7 +1910,8 @@ export function sampleFeed(): FeedItem[] {
       kind: 'opener',
       eyebrow: 'Match Center',
       title: 'Gameweek 7, Here We Go!',
-      body: 'First teams are out.',
+      body: 'Picks are locked. Arsenal v Bournemouth gets us going at 12:30.',
+      topTeams: ['ARS', 'MCI', 'CHE', 'LIV', 'AVL', 'NEW', 'TOT', 'BHA', 'BRE', 'FUL'],
     },
     {
       id: 'sample-xi',

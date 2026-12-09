@@ -196,11 +196,14 @@ function matchCards(): AuditEntry[] {
   const waiting: FeedItem = {
     id: 'waiting', sortAt: 0, timeLabel: '2h 08m', stamp: '2h 08m', kind: 'waiting', eyebrow: `Gameweek ${GW}`, title: '', body: '',
   };
-  out.push(...copyCards(waiting, startingSoonCopy(GW), { code: 'M01', name: 'Starting soon', variant: '', origin }, (item, copy) => ({ ...item, title: copy.title, body: copy.line })));
+  out.push(...copyCards(waiting, startingSoonCopy(GW, { match: 'Arsenal v Bournemouth', time: '12:30', when: 'Saturday' }), { code: 'M01', name: 'Starting soon', variant: '', origin }, (item, copy) => ({ ...item, title: copy.title, body: copy.line })));
 
   // M02 Here We Go (`opener`).
-  const opener: FeedItem = { id: 'gw-open', sortAt: 0, timeLabel: '13:45', stamp: '13:45', kind: 'opener', eyebrow: 'Match Center', title: '', body: '' };
-  out.push(...copyCards(opener, openerCopy(GW), { code: 'M02', name: 'Here We Go', variant: '', origin }, (item, copy) => ({ ...item, title: copy.title, body: copy.line })));
+  const opener: FeedItem = {
+    id: 'gw-open', sortAt: 0, timeLabel: '13:45', stamp: '13:45', kind: 'opener', eyebrow: 'Match Center', title: '', body: '',
+    topTeams: ['ARS', 'MCI', 'CHE', 'LIV', 'AVL', 'NEW', 'TOT', 'BHA', 'BRE', 'FUL'],
+  };
+  out.push(...copyCards(opener, openerCopy(GW, { match: 'Arsenal v Bournemouth', time: '12:30' }), { code: 'M02', name: 'Here We Go', variant: '', origin }, (item, copy) => ({ ...item, title: copy.title, body: copy.line })));
 
   // M03 Line-up: lineupIntro() picks from the pick split (not the copy bank's lineupCopy).
   const lineupTop = { homeName: 'Arsenal', awayName: 'Coventry', kickoffLabel: '15:00', homeForm: 'WWDLW', awayForm: 'LDWDL', homeRank: 1, awayRank: 19 };

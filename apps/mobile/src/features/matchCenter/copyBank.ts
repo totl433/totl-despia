@@ -59,19 +59,34 @@ export function nextGwHereCopy(nextGw: number, lastLine: string): CopyVersion[] 
   ];
 }
 
-export function startingSoonCopy(gw: number): CopyVersion[] {
+/**
+ * M01 Starting soon. It can sit in the feed all prediction week, so the copy works days out:
+ * `first.when` is "today", "tomorrow" or a weekday.
+ */
+export function startingSoonCopy(gw: number, first?: (OpenerFirstMatch & { when: string }) | null): CopyVersion[] {
+  if (!first) {
+    return [
+      { title: `Gameweek ${gw} is coming`, line: 'Picks lock 75 minutes before the first kick-off.' },
+      { title: `Next up, Gameweek ${gw}`, line: 'Picks lock 75 minutes before the first kick-off.' },
+    ];
+  }
   return [
-    { title: `Gameweek ${gw} starting soon!`, line: 'First teams are almost out.' },
-    { title: 'Almost time', line: 'First teams are on the way.' },
-    { title: `Gameweek ${gw} is about to start`, line: 'Waiting on the first XIs.' },
+    { title: `Gameweek ${gw} kicks off ${first.when}`, line: `First up, ${first.match} at ${first.time}.` },
+    { title: `Gameweek ${gw} is coming`, line: `${first.match} gets us going ${first.when} at ${first.time}.` },
+    { title: `Next up, Gameweek ${gw}`, line: `${first.match} kicks it off ${first.when} at ${first.time}.` },
   ];
 }
 
-export function openerCopy(gw: number): CopyVersion[] {
+/** The gameweek's first match, as M02 names it: "Arsenal v Bournemouth" and "12:30". */
+export type OpenerFirstMatch = { match: string; time: string };
+
+/** M02 lands at the predictions deadline, so it says picks are locked and what's first. */
+export function openerCopy(gw: number, first?: OpenerFirstMatch | null): CopyVersion[] {
+  const line = first ? `Picks are locked. ${first.match} gets us going at ${first.time}.` : 'Picks are locked. Time to see who called it.';
   return [
-    { title: `Gameweek ${gw}, Here We Go!`, line: 'First teams are out.' },
-    { title: `Gameweek ${gw}, Here We Go!`, line: "The teams are in. We're underway." },
-    { title: 'Here We Go!', line: `First XIs are out for Gameweek ${gw}.` },
+    { title: `Gameweek ${gw}, Here We Go!`, line },
+    { title: `Gameweek ${gw}, Here We Go!`, line },
+    { title: 'Here We Go!', line },
   ];
 }
 

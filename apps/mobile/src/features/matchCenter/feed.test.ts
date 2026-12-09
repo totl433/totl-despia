@@ -4,7 +4,7 @@ import { describe, expect, it, vi } from 'vitest';
 // League avatars load images through react-native, which vitest can't parse.
 vi.mock('../../lib/leagueAvatars', () => ({ resolveLeagueAvatarUri: () => null }));
 
-import { buildMatchFeed, fixtureEngagementId, fixtureIndexOfCard, fixtureSides, sideForGoal } from './feed';
+import { buildMatchFeed, fixtureEngagementId, fixtureIndexOfCard, fixtureSides, kickoffDayLabel, openerFirstMatch, sideForGoal, topTeamCodes, waitingCountdown } from './feed';
 import { mergeGameCentrePosts, type GameCentrePost } from './posts';
 
 const KO = Date.parse('2026-10-19T19:00:00Z');
@@ -370,5 +370,44 @@ describe('mini-league snapshots', () => {
     expect(rank.length).toBeGreaterThan(0);
     expect(rank[0].standings?.[0]).toMatchObject({ name: 'Easy League', leagueId: 'league-easy' });
     expect(rank[0].boards?.map((board) => board.tab)).toEqual(['gw', 'monthly', 'overall']);
+  });
+});
+
+describe('M02 first match', () => {
+  it('names the earliest kick-off, lowest fixture index on a tie', () => {
+    const later: Fixture = { ...spursCoventry, fixture_index: 1, kickoff_time: '2026-10-19T21:00:00Z', home_name: 'Arsenal', away_name: 'Chelsea' };
+    const tied: Fixture = { ...spursCoventry, fixture_index: 12, home_name: 'Everton', away_name: 'Fulham' };
+    const first = openerFirstMatch([later, tied, spursCoventry]);
+    expect(first?.match).toBe(`${fixtureSides(spursCoventry).home.name} v ${fixtureSides(spursCoventry).away.name}`);
+    expect(first?.time).toMatch(/^\d{2}:\d{2}$/);
+  });
+
+  it('gives nothing without kick-off times', () => {
+    expect(openerFirstMatch([{ ...spursCoventry, kickoff_time: null as unknown as string }])).toBeNull();
+  });
+});
+
+describe('M02 top teams', () => {
+  it('lists codes by league position, 1st first, ten at most', () => {
+    const positions: Record<string, number> = {};
+    ['ARS', 'MCI', 'CHE', 'LIV', 'AVL', 'NEW', 'TOT', 'BHA', 'BRE', 'FUL', 'EVE', 'WHU'].forEach((code, i) => {
+      positions[code] = 12 - i;
+    });
+    expect(topTeamCodes(positions)).toEqual(['WHU', 'EVE', 'FUL', 'BRE', 'BHA', 'TOT', 'NEW', 'AVL', 'LIV', 'CHE']);
+    expect(topTeamCodes(null)).toEqual([]);
+  });
+});
+
+describe('M01 countdown and day', () => {
+  it('counts in days and hours a day or more out', () => {
+    expect(waitingCountdown((2 * 24 + 4) * 3_600_000 + 30 * 60_000)).toBe('2d 4h');
+    expect(waitingCountdown(2 * 3_600_000 + 8 * 60_000)).toBe('2h 08m 00s');
+  });
+
+  it('says today, tomorrow or the weekday', () => {
+    const now = new Date(2026, 11, 7, 9, 0).getTime(); // Monday
+    expect(kickoffDayLabel(new Date(2026, 11, 7, 20, 0).getTime(), now)).toBe('today');
+    expect(kickoffDayLabel(new Date(2026, 11, 8, 0, 30).getTime(), now)).toBe('tomorrow');
+    expect(kickoffDayLabel(new Date(2026, 11, 12, 12, 30).getTime(), now)).toBe('Saturday');
   });
 });
