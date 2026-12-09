@@ -20,6 +20,9 @@ export type ScheduledShout = { kind: WinnerShoutKind | FillerShoutKind; at: numb
 export type ScheduledStat = { kind: StatMomentKind; at: number };
 export type BusyInterval = { from: number; to: number };
 
+/** Most Insights cards one gameweek shows, so a quiet week doesn't stack them up. */
+export const MAX_STATS_PER_GW = 2;
+
 /** Prediction-week first: draws / away, then the season table stats. */
 export const OPEN_STAT_ORDER: StatMomentKind[] = ['draws', 'away', 'missed', 'easiest', 'late'];
 /** After kick-off: table stats first, then leftover draw / away reminders. */
@@ -183,7 +186,7 @@ export function assignStatSlots(kinds: StatMomentKind[], slots: number[], used: 
 }
 
 /**
- * Drop one season-stat card into each leftover quiet slot.
+ * Drop one season-stat card into each leftover quiet slot, at most MAX_STATS_PER_GW a gameweek.
  * Predictions-open days take draws / away first; live and after-FT leftovers take the rest.
  */
 export function scheduleStatMoments(input: {
@@ -201,17 +204,18 @@ export function scheduleStatMoments(input: {
   const pick = (order: StatMomentKind[]) => order.filter((kind) => available.has(kind));
   const hardStop = input.nextHereWeGoMs ?? Number.POSITIVE_INFINITY;
   const assigned: ScheduledStat[] = [];
+  const room = (slots: number[]) => slots.slice(0, Math.max(0, MAX_STATS_PER_GW - assigned.length));
 
   if (input.gwOpenMs != null && input.deadlineMs != null) {
     assigned.push(
       ...assignStatSlots(
         pick(OPEN_STAT_ORDER),
-        leftoverQuietSlots({
+        room(leftoverQuietSlots({
           startMs: input.gwOpenMs,
           hardStopMs: Math.min(input.deadlineMs, hardStop),
           nowMs: input.nowMs,
           busy: input.busy,
-        }),
+        })),
         used
       )
     );
@@ -221,14 +225,14 @@ export function scheduleStatMoments(input: {
     assigned.push(
       ...assignStatSlots(
         pick(WEEK_STAT_ORDER),
-        leftoverQuietSlots({
+        room(leftoverQuietSlots({
           startMs: input.lastFtMs,
           hardStopMs: hardStop,
           nowMs: input.nowMs,
           firstSoon: true,
           reservedMs: input.reservedMs,
           busy: input.busy,
-        }),
+        })),
         used
       )
     );
@@ -239,13 +243,13 @@ export function scheduleStatMoments(input: {
     assigned.push(
       ...assignStatSlots(
         pick(WEEK_STAT_ORDER),
-        leftoverQuietSlots({
+        room(leftoverQuietSlots({
           startMs: input.deadlineMs,
           hardStopMs: hardStop,
           nowMs: input.nowMs,
           reservedMs: input.reservedMs,
           busy: input.busy,
-        }),
+        })),
         used
       )
     );
