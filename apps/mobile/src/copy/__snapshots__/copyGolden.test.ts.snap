@@ -1,0 +1,2812 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`card copy golden output > copy bank is unchanged 1`] = `
+{
+  "awayWins 0": [
+    {
+      "line": "Don't forget, 0 percent of games this season are away wins.",
+      "title": "Away wins this season",
+    },
+    {
+      "line": "Away wins: 0 percent this season. Not rare.",
+      "title": "Away wins this season",
+    },
+    {
+      "line": "Nearly a third of games this season go to the away side.",
+      "title": "Away wins this season",
+    },
+  ],
+  "awayWins 100": [
+    {
+      "line": "Don't forget, 100 percent of games this season are away wins.",
+      "title": "Away wins this season",
+    },
+    {
+      "line": "Away wins: 100 percent this season. Not rare.",
+      "title": "Away wins this season",
+    },
+    {
+      "line": "Nearly a third of games this season go to the away side.",
+      "title": "Away wins this season",
+    },
+  ],
+  "awayWins 27": [
+    {
+      "line": "Don't forget, 27 percent of games this season are away wins.",
+      "title": "Away wins this season",
+    },
+    {
+      "line": "Away wins: 27 percent this season. Not rare.",
+      "title": "Away wins this season",
+    },
+    {
+      "line": "Nearly a third of games this season go to the away side.",
+      "title": "Away wins this season",
+    },
+  ],
+  "comingSoon 1": [
+    {
+      "line": "Gameweek 7: 6/10",
+      "title": "Gameweek 2 coming soon",
+    },
+    {
+      "line": "Gameweek 7: 6/10",
+      "title": "Gameweek 2 is on the way",
+    },
+    {
+      "line": "Gameweek 7: 6/10",
+      "title": "Next up, Gameweek 2",
+    },
+  ],
+  "comingSoon 38": [
+    {
+      "line": "Gameweek 7: 6/10",
+      "title": "Gameweek 39 coming soon",
+    },
+    {
+      "line": "Gameweek 7: 6/10",
+      "title": "Gameweek 39 is on the way",
+    },
+    {
+      "line": "Gameweek 7: 6/10",
+      "title": "Next up, Gameweek 39",
+    },
+  ],
+  "comingSoon 7": [
+    {
+      "line": "Gameweek 7: 6/10",
+      "title": "Gameweek 8 coming soon",
+    },
+    {
+      "line": "Gameweek 7: 6/10",
+      "title": "Gameweek 8 is on the way",
+    },
+    {
+      "line": "Gameweek 7: 6/10",
+      "title": "Next up, Gameweek 8",
+    },
+  ],
+  "deadlinePinTitles": [
+    "Don't miss the deadline!",
+    "Get your Predictions in",
+    "Deadline Friday, 18:00",
+  ],
+  "draws 0": [
+    {
+      "line": "Don't forget, 0 percent of games this season are draws. Think about that when you're doing your Predictions.",
+      "title": "Draws this season",
+    },
+    {
+      "line": "0 percent of games this season are draws. Worth a look.",
+      "title": "Draws this season",
+    },
+    {
+      "line": "Draws are in play — 0 percent this season. Don't ignore them.",
+      "title": "Draws this season",
+    },
+  ],
+  "draws 100": [
+    {
+      "line": "Don't forget, 100 percent of games this season are draws. Think about that when you're doing your Predictions.",
+      "title": "Draws this season",
+    },
+    {
+      "line": "100 percent of games this season are draws. Worth a look.",
+      "title": "Draws this season",
+    },
+    {
+      "line": "Draws are in play — 100 percent this season. Don't ignore them.",
+      "title": "Draws this season",
+    },
+  ],
+  "draws 27": [
+    {
+      "line": "Don't forget, 27 percent of games this season are draws. Think about that when you're doing your Predictions.",
+      "title": "Draws this season",
+    },
+    {
+      "line": "27 percent of games this season are draws. Worth a look.",
+      "title": "Draws this season",
+    },
+    {
+      "line": "Draws are in play — 27 percent this season. Don't ignore them.",
+      "title": "Draws this season",
+    },
+  ],
+  "easiest Arsenal 0": [
+    {
+      "line": "Arsenal are running as the easiest team this season so far. People get them right 0% of the time.",
+      "title": "Easiest team",
+    },
+    {
+      "line": "Arsenal are the banker this season. 0% of Predictions land.",
+      "title": "Easiest team",
+    },
+    {
+      "line": "If you're stuck, Arsenal. People get them right 0% of the time.",
+      "title": "Easiest team",
+    },
+  ],
+  "easiest Arsenal 100": [
+    {
+      "line": "Arsenal are running as the easiest team this season so far. People get them right 100% of the time.",
+      "title": "Easiest team",
+    },
+    {
+      "line": "Arsenal are the banker this season. 100% of Predictions land.",
+      "title": "Easiest team",
+    },
+    {
+      "line": "If you're stuck, Arsenal. People get them right 100% of the time.",
+      "title": "Easiest team",
+    },
+  ],
+  "easiest Arsenal 33": [
+    {
+      "line": "Arsenal are running as the easiest team this season so far. People get them right 33% of the time.",
+      "title": "Easiest team",
+    },
+    {
+      "line": "Arsenal are the banker this season. 33% of Predictions land.",
+      "title": "Easiest team",
+    },
+    {
+      "line": "If you're stuck, Arsenal. People get them right 33% of the time.",
+      "title": "Easiest team",
+    },
+  ],
+  "easiest Brighton & Hove Albion 0": [
+    {
+      "line": "Brighton & Hove Albion are running as the easiest team this season so far. People get them right 0% of the time.",
+      "title": "Easiest team",
+    },
+    {
+      "line": "Brighton & Hove Albion are the banker this season. 0% of Predictions land.",
+      "title": "Easiest team",
+    },
+    {
+      "line": "If you're stuck, Brighton & Hove Albion. People get them right 0% of the time.",
+      "title": "Easiest team",
+    },
+  ],
+  "easiest Brighton & Hove Albion 100": [
+    {
+      "line": "Brighton & Hove Albion are running as the easiest team this season so far. People get them right 100% of the time.",
+      "title": "Easiest team",
+    },
+    {
+      "line": "Brighton & Hove Albion are the banker this season. 100% of Predictions land.",
+      "title": "Easiest team",
+    },
+    {
+      "line": "If you're stuck, Brighton & Hove Albion. People get them right 100% of the time.",
+      "title": "Easiest team",
+    },
+  ],
+  "easiest Brighton & Hove Albion 33": [
+    {
+      "line": "Brighton & Hove Albion are running as the easiest team this season so far. People get them right 33% of the time.",
+      "title": "Easiest team",
+    },
+    {
+      "line": "Brighton & Hove Albion are the banker this season. 33% of Predictions land.",
+      "title": "Easiest team",
+    },
+    {
+      "line": "If you're stuck, Brighton & Hove Albion. People get them right 33% of the time.",
+      "title": "Easiest team",
+    },
+  ],
+  "easiest {team} 0": [
+    {
+      "line": "{team} are running as the easiest team this season so far. People get them right 0% of the time.",
+      "title": "Easiest team",
+    },
+    {
+      "line": "{team} are the banker this season. 0% of Predictions land.",
+      "title": "Easiest team",
+    },
+    {
+      "line": "If you're stuck, {team}. People get them right 0% of the time.",
+      "title": "Easiest team",
+    },
+  ],
+  "easiest {team} 100": [
+    {
+      "line": "{team} are running as the easiest team this season so far. People get them right 100% of the time.",
+      "title": "Easiest team",
+    },
+    {
+      "line": "{team} are the banker this season. 100% of Predictions land.",
+      "title": "Easiest team",
+    },
+    {
+      "line": "If you're stuck, {team}. People get them right 100% of the time.",
+      "title": "Easiest team",
+    },
+  ],
+  "easiest {team} 33": [
+    {
+      "line": "{team} are running as the easiest team this season so far. People get them right 33% of the time.",
+      "title": "Easiest team",
+    },
+    {
+      "line": "{team} are the banker this season. 33% of Predictions land.",
+      "title": "Easiest team",
+    },
+    {
+      "line": "If you're stuck, {team}. People get them right 33% of the time.",
+      "title": "Easiest team",
+    },
+  ],
+  "everyonePredicted $& {league}": [
+    {
+      "line": "Everyone has their Predictions in.",
+      "title": "$& {league}",
+    },
+    {
+      "line": "That's everyone. Predictions are in.",
+      "title": "$& {league}",
+    },
+    {
+      "line": "Fully in. Everybody's predicted.",
+      "title": "$& {league}",
+    },
+  ],
+  "everyonePredicted The Lads": [
+    {
+      "line": "Everyone has their Predictions in.",
+      "title": "The Lads",
+    },
+    {
+      "line": "That's everyone. Predictions are in.",
+      "title": "The Lads",
+    },
+    {
+      "line": "Fully in. Everybody's predicted.",
+      "title": "The Lads",
+    },
+  ],
+  "fixtures 1": [
+    {
+      "line": "The games are in.",
+      "title": "Gameweek 1 fixtures",
+    },
+    {
+      "line": "Here's who plays.",
+      "title": "Gameweek 1 fixtures",
+    },
+    {
+      "line": "New fixtures. Get your Predictions in.",
+      "title": "Gameweek 1 fixtures",
+    },
+  ],
+  "fixtures 38": [
+    {
+      "line": "The games are in.",
+      "title": "Gameweek 38 fixtures",
+    },
+    {
+      "line": "Here's who plays.",
+      "title": "Gameweek 38 fixtures",
+    },
+    {
+      "line": "New fixtures. Get your Predictions in.",
+      "title": "Gameweek 38 fixtures",
+    },
+  ],
+  "fixtures 7": [
+    {
+      "line": "The games are in.",
+      "title": "Gameweek 7 fixtures",
+    },
+    {
+      "line": "Here's who plays.",
+      "title": "Gameweek 7 fixtures",
+    },
+    {
+      "line": "New fixtures. Get your Predictions in.",
+      "title": "Gameweek 7 fixtures",
+    },
+  ],
+  "goodLuck Adam V and Jof many": [
+    {
+      "line": "Many players are on a nine going into the final game. Good luck!",
+      "title": "Good luck",
+    },
+    {
+      "line": "A lot of you are on nine. One game left. Good luck!",
+      "title": "Good luck",
+    },
+    {
+      "line": "Plenty of players are one result from a ten. Don't blow it.",
+      "title": "Good luck",
+    },
+  ],
+  "goodLuck Adam V and Jof one": [
+    {
+      "line": "Adam V and Jof is on a nine going into the final game. Good luck!",
+      "title": "Good luck",
+    },
+    {
+      "line": "Nine out of nine for Adam V and Jof. One game left. Good luck!",
+      "title": "Good luck",
+    },
+    {
+      "line": "Adam V and Jof is one result from a ten. Don't blow it.",
+      "title": "Good luck",
+    },
+  ],
+  "goodLuck Adam V and Jof plural": [
+    {
+      "line": "Adam V and Jof are on a nine going into the final game. Good luck!",
+      "title": "Good luck",
+    },
+    {
+      "line": "Nine out of nine for Adam V and Jof. One game left. Good luck!",
+      "title": "Good luck",
+    },
+    {
+      "line": "Adam V and Jof are one result from a ten. Don't blow it.",
+      "title": "Good luck",
+    },
+  ],
+  "goodLuck Adam V and Jof plural-explicit": [
+    {
+      "line": "Adam V and Jof are on a nine going into the final game. Good luck!",
+      "title": "Good luck",
+    },
+    {
+      "line": "Nine out of nine for Adam V and Jof. One game left. Good luck!",
+      "title": "Good luck",
+    },
+    {
+      "line": "Adam V and Jof are one result from a ten. Don't blow it.",
+      "title": "Good luck",
+    },
+  ],
+  "goodLuck Adam V many": [
+    {
+      "line": "Many players are on a nine going into the final game. Good luck!",
+      "title": "Good luck",
+    },
+    {
+      "line": "A lot of you are on nine. One game left. Good luck!",
+      "title": "Good luck",
+    },
+    {
+      "line": "Plenty of players are one result from a ten. Don't blow it.",
+      "title": "Good luck",
+    },
+  ],
+  "goodLuck Adam V one": [
+    {
+      "line": "Adam V is on a nine going into the final game. Good luck!",
+      "title": "Good luck",
+    },
+    {
+      "line": "Nine out of nine for Adam V. One game left. Good luck!",
+      "title": "Good luck",
+    },
+    {
+      "line": "Adam V is one result from a ten. Don't blow it.",
+      "title": "Good luck",
+    },
+  ],
+  "goodLuck Adam V plural": [
+    {
+      "line": "Adam V are on a nine going into the final game. Good luck!",
+      "title": "Good luck",
+    },
+    {
+      "line": "Nine out of nine for Adam V. One game left. Good luck!",
+      "title": "Good luck",
+    },
+    {
+      "line": "Adam V are one result from a ten. Don't blow it.",
+      "title": "Good luck",
+    },
+  ],
+  "goodLuck Adam V plural-explicit": [
+    {
+      "line": "Adam V are on a nine going into the final game. Good luck!",
+      "title": "Good luck",
+    },
+    {
+      "line": "Nine out of nine for Adam V. One game left. Good luck!",
+      "title": "Good luck",
+    },
+    {
+      "line": "Adam V are one result from a ten. Don't blow it.",
+      "title": "Good luck",
+    },
+  ],
+  "goodLuck Sam $& {gw} co many": [
+    {
+      "line": "Many players are on a nine going into the final game. Good luck!",
+      "title": "Good luck",
+    },
+    {
+      "line": "A lot of you are on nine. One game left. Good luck!",
+      "title": "Good luck",
+    },
+    {
+      "line": "Plenty of players are one result from a ten. Don't blow it.",
+      "title": "Good luck",
+    },
+  ],
+  "goodLuck Sam $& {gw} co one": [
+    {
+      "line": "Sam $& {gw} co is on a nine going into the final game. Good luck!",
+      "title": "Good luck",
+    },
+    {
+      "line": "Nine out of nine for Sam $& {gw} co. One game left. Good luck!",
+      "title": "Good luck",
+    },
+    {
+      "line": "Sam $& {gw} co is one result from a ten. Don't blow it.",
+      "title": "Good luck",
+    },
+  ],
+  "goodLuck Sam $& {gw} co plural": [
+    {
+      "line": "Sam $& {gw} co are on a nine going into the final game. Good luck!",
+      "title": "Good luck",
+    },
+    {
+      "line": "Nine out of nine for Sam $& {gw} co. One game left. Good luck!",
+      "title": "Good luck",
+    },
+    {
+      "line": "Sam $& {gw} co are one result from a ten. Don't blow it.",
+      "title": "Good luck",
+    },
+  ],
+  "goodLuck Sam $& {gw} co plural-explicit": [
+    {
+      "line": "Sam $& {gw} co are on a nine going into the final game. Good luck!",
+      "title": "Good luck",
+    },
+    {
+      "line": "Nine out of nine for Sam $& {gw} co. One game left. Good luck!",
+      "title": "Good luck",
+    },
+    {
+      "line": "Sam $& {gw} co are one result from a ten. Don't blow it.",
+      "title": "Good luck",
+    },
+  ],
+  "invite $& {league}": [
+    {
+      "line": "You've been invited to $& {league}",
+      "title": "Mini-leagues",
+    },
+    {
+      "line": "$& {league} wants you in",
+      "title": "Mini-leagues",
+    },
+    {
+      "line": "You've got an invite. $& {league}.",
+      "title": "Mini-leagues",
+    },
+  ],
+  "invite The Lads": [
+    {
+      "line": "You've been invited to The Lads",
+      "title": "Mini-leagues",
+    },
+    {
+      "line": "The Lads wants you in",
+      "title": "Mini-leagues",
+    },
+    {
+      "line": "You've got an invite. The Lads.",
+      "title": "Mini-leagues",
+    },
+  ],
+  "kickoff $& v {match}": [
+    {
+      "line": "$& v {match}. Let's get the conversation started — add a comment below.",
+      "title": "We're off",
+    },
+    {
+      "line": "$& v {match}. Say something. Comments are open.",
+      "title": "We're off",
+    },
+    {
+      "line": "$& v {match} is live. Get in the comments.",
+      "title": "Kick-off",
+    },
+  ],
+  "kickoff Arsenal v Chelsea": [
+    {
+      "line": "Arsenal v Chelsea. Let's get the conversation started — add a comment below.",
+      "title": "We're off",
+    },
+    {
+      "line": "Arsenal v Chelsea. Say something. Comments are open.",
+      "title": "We're off",
+    },
+    {
+      "line": "Arsenal v Chelsea is live. Get in the comments.",
+      "title": "Kick-off",
+    },
+  ],
+  "lastMinute Arsenal": [
+    {
+      "line": "Arsenal are the last minute heroes this season — they most often draw or win games at 90 plus minutes.",
+      "title": "Last minute heroes",
+    },
+    {
+      "line": "Arsenal keep nicking it at 90 plus this season.",
+      "title": "Last minute heroes",
+    },
+    {
+      "line": "Don't write Arsenal off. They win or draw late more than anyone.",
+      "title": "Last minute heroes",
+    },
+  ],
+  "lastMinute Brighton & Hove Albion": [
+    {
+      "line": "Brighton & Hove Albion are the last minute heroes this season — they most often draw or win games at 90 plus minutes.",
+      "title": "Last minute heroes",
+    },
+    {
+      "line": "Brighton & Hove Albion keep nicking it at 90 plus this season.",
+      "title": "Last minute heroes",
+    },
+    {
+      "line": "Don't write Brighton & Hove Albion off. They win or draw late more than anyone.",
+      "title": "Last minute heroes",
+    },
+  ],
+  "lastMinute {team}": [
+    {
+      "line": "{team} are the last minute heroes this season — they most often draw or win games at 90 plus minutes.",
+      "title": "Last minute heroes",
+    },
+    {
+      "line": "{team} keep nicking it at 90 plus this season.",
+      "title": "Last minute heroes",
+    },
+    {
+      "line": "Don't write {team} off. They win or draw late more than anyone.",
+      "title": "Last minute heroes",
+    },
+  ],
+  "lineup Arsenal": [
+    {
+      "line": "Players are backing Arsenal for the win.",
+      "title": "Line-up",
+    },
+    {
+      "line": "Teams are out. Arsenal, and it's not even close.",
+      "title": "Line-up",
+    },
+    {
+      "line": "Teams are out. Tight one. Arsenal, just about.",
+      "title": "Line-up",
+    },
+  ],
+  "lineup Brighton & Hove Albion": [
+    {
+      "line": "Players are backing Brighton & Hove Albion for the win.",
+      "title": "Line-up",
+    },
+    {
+      "line": "Teams are out. Brighton & Hove Albion, and it's not even close.",
+      "title": "Line-up",
+    },
+    {
+      "line": "Teams are out. Tight one. Brighton & Hove Albion, just about.",
+      "title": "Line-up",
+    },
+  ],
+  "lineup {team}": [
+    {
+      "line": "Players are backing {team} for the win.",
+      "title": "Line-up",
+    },
+    {
+      "line": "Teams are out. {team}, and it's not even close.",
+      "title": "Line-up",
+    },
+    {
+      "line": "Teams are out. Tight one. {team}, just about.",
+      "title": "Line-up",
+    },
+  ],
+  "live full-time right": [
+    {
+      "line": "You had it",
+      "title": "Full-time!!",
+    },
+    {
+      "line": "Called it. On to the next.",
+      "title": "Full-time!!",
+    },
+    {
+      "line": "That one is yours",
+      "title": "Full-time!!",
+    },
+  ],
+  "live full-time wrong": [
+    {
+      "line": "Didn't go your way",
+      "title": "Full-time!!",
+    },
+    {
+      "line": "So close",
+      "title": "Full-time!!",
+    },
+    {
+      "line": "Not this one",
+      "title": "Full-time!!",
+    },
+  ],
+  "live goal right": [
+    {
+      "line": "Going your way",
+      "title": "Goal!!",
+    },
+    {
+      "line": "Still with you",
+      "title": "Goal!!",
+    },
+    {
+      "line": "Your Prediction is looking good",
+      "title": "Goal!!",
+    },
+  ],
+  "live goal wrong": [
+    {
+      "line": "That's gone against you",
+      "title": "Goal!!",
+    },
+    {
+      "line": "Not your goal",
+      "title": "Goal!!",
+    },
+    {
+      "line": "This one's drifting away",
+      "title": "Goal!!",
+    },
+  ],
+  "live half-time right": [
+    {
+      "line": "Still with you",
+      "title": "Half-time",
+    },
+    {
+      "line": "Holding at the break",
+      "title": "Half-time",
+    },
+    {
+      "line": "Your call is still on",
+      "title": "Half-time",
+    },
+  ],
+  "live half-time wrong": [
+    {
+      "line": "Not your scoreline at the break",
+      "title": "Half-time",
+    },
+    {
+      "line": "Against you at half-time",
+      "title": "Half-time",
+    },
+    {
+      "line": "Your Prediction is off at the break",
+      "title": "Half-time",
+    },
+  ],
+  "live ruled-out right": [
+    {
+      "line": "VAR's just done you a favour.",
+      "title": "Goal ruled out",
+    },
+    {
+      "line": "Still with you. VAR wiped that.",
+      "title": "Goal ruled out",
+    },
+    {
+      "line": "That one wasn't standing. Your call is back on.",
+      "title": "Goal ruled out",
+    },
+  ],
+  "live ruled-out wrong": [
+    {
+      "line": "That was yours. VAR's had a word.",
+      "title": "Goal ruled out",
+    },
+    {
+      "line": "Unlucky. Goal's gone.",
+      "title": "Goal ruled out",
+    },
+    {
+      "line": "VAR's taken that off you.",
+      "title": "Goal ruled out",
+    },
+  ],
+  "live second-half right": [
+    {
+      "line": "They're back. Still with you.",
+      "title": "Second half",
+    },
+    {
+      "line": "Here we go again. Your call is still on.",
+      "title": "Second half",
+    },
+    {
+      "line": "Back out. Plenty of time — you're in front.",
+      "title": "Second half",
+    },
+  ],
+  "live second-half wrong": [
+    {
+      "line": "They're back. Time to turn this.",
+      "title": "Second half",
+    },
+    {
+      "line": "Here we go again. You need something here.",
+      "title": "Second half",
+    },
+    {
+      "line": "Back out. Not your game yet.",
+      "title": "Second half",
+    },
+  ],
+  "mlSnapshot $& {line}": [
+    {
+      "line": "$& {line}",
+      "title": "Mini-leagues",
+    },
+    {
+      "line": "$& {line}",
+      "title": "Mini-leagues",
+    },
+    {
+      "line": "$& {line}",
+      "title": "Mini-leagues",
+    },
+  ],
+  "mlSnapshot You lead The Lads by 3": [
+    {
+      "line": "You lead The Lads by 3",
+      "title": "Mini-leagues",
+    },
+    {
+      "line": "You lead The Lads by 3",
+      "title": "Mini-leagues",
+    },
+    {
+      "line": "You lead The Lads by 3",
+      "title": "Mini-leagues",
+    },
+  ],
+  "mostMissed Arsenal 0": [
+    {
+      "line": "Arsenal are currently the team most players get wrong this season. Only 0% of players predict them correctly.",
+      "title": "Most missed",
+    },
+    {
+      "line": "Arsenal are the trap this season. Only 0% get them right.",
+      "title": "Most missed",
+    },
+    {
+      "line": "Careful with Arsenal. Most people miss them — 0% right so far.",
+      "title": "Most missed",
+    },
+  ],
+  "mostMissed Arsenal 100": [
+    {
+      "line": "Arsenal are currently the team most players get wrong this season. Only 100% of players predict them correctly.",
+      "title": "Most missed",
+    },
+    {
+      "line": "Arsenal are the trap this season. Only 100% get them right.",
+      "title": "Most missed",
+    },
+    {
+      "line": "Careful with Arsenal. Most people miss them — 100% right so far.",
+      "title": "Most missed",
+    },
+  ],
+  "mostMissed Arsenal 33": [
+    {
+      "line": "Arsenal are currently the team most players get wrong this season. Only 33% of players predict them correctly.",
+      "title": "Most missed",
+    },
+    {
+      "line": "Arsenal are the trap this season. Only 33% get them right.",
+      "title": "Most missed",
+    },
+    {
+      "line": "Careful with Arsenal. Most people miss them — 33% right so far.",
+      "title": "Most missed",
+    },
+  ],
+  "mostMissed Brighton & Hove Albion 0": [
+    {
+      "line": "Brighton & Hove Albion are currently the team most players get wrong this season. Only 0% of players predict them correctly.",
+      "title": "Most missed",
+    },
+    {
+      "line": "Brighton & Hove Albion are the trap this season. Only 0% get them right.",
+      "title": "Most missed",
+    },
+    {
+      "line": "Careful with Brighton & Hove Albion. Most people miss them — 0% right so far.",
+      "title": "Most missed",
+    },
+  ],
+  "mostMissed Brighton & Hove Albion 100": [
+    {
+      "line": "Brighton & Hove Albion are currently the team most players get wrong this season. Only 100% of players predict them correctly.",
+      "title": "Most missed",
+    },
+    {
+      "line": "Brighton & Hove Albion are the trap this season. Only 100% get them right.",
+      "title": "Most missed",
+    },
+    {
+      "line": "Careful with Brighton & Hove Albion. Most people miss them — 100% right so far.",
+      "title": "Most missed",
+    },
+  ],
+  "mostMissed Brighton & Hove Albion 33": [
+    {
+      "line": "Brighton & Hove Albion are currently the team most players get wrong this season. Only 33% of players predict them correctly.",
+      "title": "Most missed",
+    },
+    {
+      "line": "Brighton & Hove Albion are the trap this season. Only 33% get them right.",
+      "title": "Most missed",
+    },
+    {
+      "line": "Careful with Brighton & Hove Albion. Most people miss them — 33% right so far.",
+      "title": "Most missed",
+    },
+  ],
+  "mostMissed {team} 0": [
+    {
+      "line": "{team} are currently the team most players get wrong this season. Only 0% of players predict them correctly.",
+      "title": "Most missed",
+    },
+    {
+      "line": "{team} are the trap this season. Only 0% get them right.",
+      "title": "Most missed",
+    },
+    {
+      "line": "Careful with {team}. Most people miss them — 0% right so far.",
+      "title": "Most missed",
+    },
+  ],
+  "mostMissed {team} 100": [
+    {
+      "line": "{team} are currently the team most players get wrong this season. Only 100% of players predict them correctly.",
+      "title": "Most missed",
+    },
+    {
+      "line": "{team} are the trap this season. Only 100% get them right.",
+      "title": "Most missed",
+    },
+    {
+      "line": "Careful with {team}. Most people miss them — 100% right so far.",
+      "title": "Most missed",
+    },
+  ],
+  "mostMissed {team} 33": [
+    {
+      "line": "{team} are currently the team most players get wrong this season. Only 33% of players predict them correctly.",
+      "title": "Most missed",
+    },
+    {
+      "line": "{team} are the trap this season. Only 33% get them right.",
+      "title": "Most missed",
+    },
+    {
+      "line": "Careful with {team}. Most people miss them — 33% right so far.",
+      "title": "Most missed",
+    },
+  ],
+  "nextGwHere 1": [
+    {
+      "line": "Gameweek 7 is complete",
+      "title": "Gameweek 2 is here",
+    },
+    {
+      "line": "Gameweek 7 is complete",
+      "title": "Gameweek 2 is ready",
+    },
+    {
+      "line": "Gameweek 7 is complete",
+      "title": "Time for Gameweek 2",
+    },
+  ],
+  "nextGwHere 38": [
+    {
+      "line": "Gameweek 7 is complete",
+      "title": "Gameweek 39 is here",
+    },
+    {
+      "line": "Gameweek 7 is complete",
+      "title": "Gameweek 39 is ready",
+    },
+    {
+      "line": "Gameweek 7 is complete",
+      "title": "Time for Gameweek 39",
+    },
+  ],
+  "nextGwHere 7": [
+    {
+      "line": "Gameweek 7 is complete",
+      "title": "Gameweek 8 is here",
+    },
+    {
+      "line": "Gameweek 7 is complete",
+      "title": "Gameweek 8 is ready",
+    },
+    {
+      "line": "Gameweek 7 is complete",
+      "title": "Time for Gameweek 8",
+    },
+  ],
+  "opener first 1": [
+    {
+      "line": "Picks are locked. Arsenal v Bournemouth gets us going at 12:30.",
+      "title": "Gameweek 1, Here We Go!",
+    },
+    {
+      "line": "Picks are locked. Arsenal v Bournemouth gets us going at 12:30.",
+      "title": "Gameweek 1, Here We Go!",
+    },
+    {
+      "line": "Picks are locked. Arsenal v Bournemouth gets us going at 12:30.",
+      "title": "Here We Go!",
+    },
+  ],
+  "opener first 38": [
+    {
+      "line": "Picks are locked. Arsenal v Bournemouth gets us going at 12:30.",
+      "title": "Gameweek 38, Here We Go!",
+    },
+    {
+      "line": "Picks are locked. Arsenal v Bournemouth gets us going at 12:30.",
+      "title": "Gameweek 38, Here We Go!",
+    },
+    {
+      "line": "Picks are locked. Arsenal v Bournemouth gets us going at 12:30.",
+      "title": "Here We Go!",
+    },
+  ],
+  "opener first 7": [
+    {
+      "line": "Picks are locked. Arsenal v Bournemouth gets us going at 12:30.",
+      "title": "Gameweek 7, Here We Go!",
+    },
+    {
+      "line": "Picks are locked. Arsenal v Bournemouth gets us going at 12:30.",
+      "title": "Gameweek 7, Here We Go!",
+    },
+    {
+      "line": "Picks are locked. Arsenal v Bournemouth gets us going at 12:30.",
+      "title": "Here We Go!",
+    },
+  ],
+  "opener none 1": [
+    {
+      "line": "Picks are locked. Time to see who called it.",
+      "title": "Gameweek 1, Here We Go!",
+    },
+    {
+      "line": "Picks are locked. Time to see who called it.",
+      "title": "Gameweek 1, Here We Go!",
+    },
+    {
+      "line": "Picks are locked. Time to see who called it.",
+      "title": "Here We Go!",
+    },
+  ],
+  "opener none 38": [
+    {
+      "line": "Picks are locked. Time to see who called it.",
+      "title": "Gameweek 38, Here We Go!",
+    },
+    {
+      "line": "Picks are locked. Time to see who called it.",
+      "title": "Gameweek 38, Here We Go!",
+    },
+    {
+      "line": "Picks are locked. Time to see who called it.",
+      "title": "Here We Go!",
+    },
+  ],
+  "opener none 7": [
+    {
+      "line": "Picks are locked. Time to see who called it.",
+      "title": "Gameweek 7, Here We Go!",
+    },
+    {
+      "line": "Picks are locked. Time to see who called it.",
+      "title": "Gameweek 7, Here We Go!",
+    },
+    {
+      "line": "Picks are locked. Time to see who called it.",
+      "title": "Here We Go!",
+    },
+  ],
+  "opener odd 1": [
+    {
+      "line": "Picks are locked. $1 v {time} gets us going at $&.",
+      "title": "Gameweek 1, Here We Go!",
+    },
+    {
+      "line": "Picks are locked. $1 v {time} gets us going at $&.",
+      "title": "Gameweek 1, Here We Go!",
+    },
+    {
+      "line": "Picks are locked. $1 v {time} gets us going at $&.",
+      "title": "Here We Go!",
+    },
+  ],
+  "opener odd 38": [
+    {
+      "line": "Picks are locked. $1 v {time} gets us going at $&.",
+      "title": "Gameweek 38, Here We Go!",
+    },
+    {
+      "line": "Picks are locked. $1 v {time} gets us going at $&.",
+      "title": "Gameweek 38, Here We Go!",
+    },
+    {
+      "line": "Picks are locked. $1 v {time} gets us going at $&.",
+      "title": "Here We Go!",
+    },
+  ],
+  "opener odd 7": [
+    {
+      "line": "Picks are locked. $1 v {time} gets us going at $&.",
+      "title": "Gameweek 7, Here We Go!",
+    },
+    {
+      "line": "Picks are locked. $1 v {time} gets us going at $&.",
+      "title": "Gameweek 7, Here We Go!",
+    },
+    {
+      "line": "Picks are locked. $1 v {time} gets us going at $&.",
+      "title": "Here We Go!",
+    },
+  ],
+  "opener undefined 1": [
+    {
+      "line": "Picks are locked. Time to see who called it.",
+      "title": "Gameweek 1, Here We Go!",
+    },
+    {
+      "line": "Picks are locked. Time to see who called it.",
+      "title": "Gameweek 1, Here We Go!",
+    },
+    {
+      "line": "Picks are locked. Time to see who called it.",
+      "title": "Here We Go!",
+    },
+  ],
+  "opener undefined 38": [
+    {
+      "line": "Picks are locked. Time to see who called it.",
+      "title": "Gameweek 38, Here We Go!",
+    },
+    {
+      "line": "Picks are locked. Time to see who called it.",
+      "title": "Gameweek 38, Here We Go!",
+    },
+    {
+      "line": "Picks are locked. Time to see who called it.",
+      "title": "Here We Go!",
+    },
+  ],
+  "opener undefined 7": [
+    {
+      "line": "Picks are locked. Time to see who called it.",
+      "title": "Gameweek 7, Here We Go!",
+    },
+    {
+      "line": "Picks are locked. Time to see who called it.",
+      "title": "Gameweek 7, Here We Go!",
+    },
+    {
+      "line": "Picks are locked. Time to see who called it.",
+      "title": "Here We Go!",
+    },
+  ],
+  "playerJoined Adam V $& {league}": [
+    {
+      "line": "Adam V has joined",
+      "title": "$& {league}",
+    },
+    {
+      "line": "Adam V's in",
+      "title": "$& {league}",
+    },
+    {
+      "line": "New face: Adam V just joined",
+      "title": "$& {league}",
+    },
+  ],
+  "playerJoined Adam V The Lads": [
+    {
+      "line": "Adam V has joined",
+      "title": "The Lads",
+    },
+    {
+      "line": "Adam V's in",
+      "title": "The Lads",
+    },
+    {
+      "line": "New face: Adam V just joined",
+      "title": "The Lads",
+    },
+  ],
+  "playerJoined Adam V and Jof $& {league}": [
+    {
+      "line": "Adam V and Jof has joined",
+      "title": "$& {league}",
+    },
+    {
+      "line": "Adam V and Jof's in",
+      "title": "$& {league}",
+    },
+    {
+      "line": "New face: Adam V and Jof just joined",
+      "title": "$& {league}",
+    },
+  ],
+  "playerJoined Adam V and Jof The Lads": [
+    {
+      "line": "Adam V and Jof has joined",
+      "title": "The Lads",
+    },
+    {
+      "line": "Adam V and Jof's in",
+      "title": "The Lads",
+    },
+    {
+      "line": "New face: Adam V and Jof just joined",
+      "title": "The Lads",
+    },
+  ],
+  "playerJoined Sam $& {gw} co $& {league}": [
+    {
+      "line": "Sam $& {gw} co has joined",
+      "title": "$& {league}",
+    },
+    {
+      "line": "Sam $& {gw} co's in",
+      "title": "$& {league}",
+    },
+    {
+      "line": "New face: Sam $& {gw} co just joined",
+      "title": "$& {league}",
+    },
+  ],
+  "playerJoined Sam $& {gw} co The Lads": [
+    {
+      "line": "Sam $& {gw} co has joined",
+      "title": "The Lads",
+    },
+    {
+      "line": "Sam $& {gw} co's in",
+      "title": "The Lads",
+    },
+    {
+      "line": "New face: Sam $& {gw} co just joined",
+      "title": "The Lads",
+    },
+  ],
+  "playersDaily Adam V 1": [
+    {
+      "line": "Yesterday's winner was Adam V.",
+      "title": "Yesterday's winner",
+    },
+    {
+      "line": "Adam V won yesterday's Players.",
+      "title": "Yesterday's winner",
+    },
+    {
+      "line": "Yesterday belonged to Adam V.",
+      "title": "Yesterday's winner",
+    },
+  ],
+  "playersDaily Adam V 2": [
+    {
+      "line": "Yesterday's winners were Adam V.",
+      "title": "Yesterday's winners",
+    },
+    {
+      "line": "Adam V won yesterday's Players.",
+      "title": "Yesterday's winners",
+    },
+    {
+      "line": "Yesterday belonged to Adam V.",
+      "title": "Yesterday's winners",
+    },
+  ],
+  "playersDaily Adam V 5": [
+    {
+      "line": "Yesterday's winners were Adam V.",
+      "title": "Yesterday's winners",
+    },
+    {
+      "line": "Adam V won yesterday's Players.",
+      "title": "Yesterday's winners",
+    },
+    {
+      "line": "Yesterday belonged to Adam V.",
+      "title": "Yesterday's winners",
+    },
+  ],
+  "playersDaily Adam V and Jof 1": [
+    {
+      "line": "Yesterday's winner was Adam V and Jof.",
+      "title": "Yesterday's winner",
+    },
+    {
+      "line": "Adam V and Jof won yesterday's Players.",
+      "title": "Yesterday's winner",
+    },
+    {
+      "line": "Yesterday belonged to Adam V and Jof.",
+      "title": "Yesterday's winner",
+    },
+  ],
+  "playersDaily Adam V and Jof 2": [
+    {
+      "line": "Yesterday's winners were Adam V and Jof.",
+      "title": "Yesterday's winners",
+    },
+    {
+      "line": "Adam V and Jof won yesterday's Players.",
+      "title": "Yesterday's winners",
+    },
+    {
+      "line": "Yesterday belonged to Adam V and Jof.",
+      "title": "Yesterday's winners",
+    },
+  ],
+  "playersDaily Adam V and Jof 5": [
+    {
+      "line": "Yesterday's winners were Adam V and Jof.",
+      "title": "Yesterday's winners",
+    },
+    {
+      "line": "Adam V and Jof won yesterday's Players.",
+      "title": "Yesterday's winners",
+    },
+    {
+      "line": "Yesterday belonged to Adam V and Jof.",
+      "title": "Yesterday's winners",
+    },
+  ],
+  "playersDaily Sam $& {gw} co 1": [
+    {
+      "line": "Yesterday's winner was Sam $& {gw} co.",
+      "title": "Yesterday's winner",
+    },
+    {
+      "line": "Sam $& {gw} co won yesterday's Players.",
+      "title": "Yesterday's winner",
+    },
+    {
+      "line": "Yesterday belonged to Sam $& {gw} co.",
+      "title": "Yesterday's winner",
+    },
+  ],
+  "playersDaily Sam $& {gw} co 2": [
+    {
+      "line": "Yesterday's winners were Sam $& {gw} co.",
+      "title": "Yesterday's winners",
+    },
+    {
+      "line": "Sam $& {gw} co won yesterday's Players.",
+      "title": "Yesterday's winners",
+    },
+    {
+      "line": "Yesterday belonged to Sam $& {gw} co.",
+      "title": "Yesterday's winners",
+    },
+  ],
+  "playersDaily Sam $& {gw} co 5": [
+    {
+      "line": "Yesterday's winners were Sam $& {gw} co.",
+      "title": "Yesterday's winners",
+    },
+    {
+      "line": "Sam $& {gw} co won yesterday's Players.",
+      "title": "Yesterday's winners",
+    },
+    {
+      "line": "Yesterday belonged to Sam $& {gw} co.",
+      "title": "Yesterday's winners",
+    },
+  ],
+  "playersMonthly Adam V 1": [
+    {
+      "line": "This month's winner was Adam V.",
+      "title": "This month's winner",
+    },
+    {
+      "line": "Adam V takes the Players month.",
+      "title": "This month's winner",
+    },
+    {
+      "line": "Monthly Players honours: Adam V.",
+      "title": "This month's winner",
+    },
+  ],
+  "playersMonthly Adam V 2": [
+    {
+      "line": "This month's winners were Adam V.",
+      "title": "This month's winners",
+    },
+    {
+      "line": "Adam V take the Players month.",
+      "title": "This month's winners",
+    },
+    {
+      "line": "Monthly Players honours: Adam V.",
+      "title": "This month's winners",
+    },
+  ],
+  "playersMonthly Adam V 5": [
+    {
+      "line": "This month's winners were Adam V.",
+      "title": "This month's winners",
+    },
+    {
+      "line": "Adam V take the Players month.",
+      "title": "This month's winners",
+    },
+    {
+      "line": "Monthly Players honours: Adam V.",
+      "title": "This month's winners",
+    },
+  ],
+  "playersMonthly Adam V and Jof 1": [
+    {
+      "line": "This month's winner was Adam V and Jof.",
+      "title": "This month's winner",
+    },
+    {
+      "line": "Adam V and Jof takes the Players month.",
+      "title": "This month's winner",
+    },
+    {
+      "line": "Monthly Players honours: Adam V and Jof.",
+      "title": "This month's winner",
+    },
+  ],
+  "playersMonthly Adam V and Jof 2": [
+    {
+      "line": "This month's winners were Adam V and Jof.",
+      "title": "This month's winners",
+    },
+    {
+      "line": "Adam V and Jof take the Players month.",
+      "title": "This month's winners",
+    },
+    {
+      "line": "Monthly Players honours: Adam V and Jof.",
+      "title": "This month's winners",
+    },
+  ],
+  "playersMonthly Adam V and Jof 5": [
+    {
+      "line": "This month's winners were Adam V and Jof.",
+      "title": "This month's winners",
+    },
+    {
+      "line": "Adam V and Jof take the Players month.",
+      "title": "This month's winners",
+    },
+    {
+      "line": "Monthly Players honours: Adam V and Jof.",
+      "title": "This month's winners",
+    },
+  ],
+  "playersMonthly Sam $& {gw} co 1": [
+    {
+      "line": "This month's winner was Sam $& {gw} co.",
+      "title": "This month's winner",
+    },
+    {
+      "line": "Sam $& {gw} co takes the Players month.",
+      "title": "This month's winner",
+    },
+    {
+      "line": "Monthly Players honours: Sam $& {gw} co.",
+      "title": "This month's winner",
+    },
+  ],
+  "playersMonthly Sam $& {gw} co 2": [
+    {
+      "line": "This month's winners were Sam $& {gw} co.",
+      "title": "This month's winners",
+    },
+    {
+      "line": "Sam $& {gw} co take the Players month.",
+      "title": "This month's winners",
+    },
+    {
+      "line": "Monthly Players honours: Sam $& {gw} co.",
+      "title": "This month's winners",
+    },
+  ],
+  "playersMonthly Sam $& {gw} co 5": [
+    {
+      "line": "This month's winners were Sam $& {gw} co.",
+      "title": "This month's winners",
+    },
+    {
+      "line": "Sam $& {gw} co take the Players month.",
+      "title": "This month's winners",
+    },
+    {
+      "line": "Monthly Players honours: Sam $& {gw} co.",
+      "title": "This month's winners",
+    },
+  ],
+  "playersNudge": [
+    {
+      "line": "You haven't played today's game yet.",
+      "title": "The Players",
+    },
+    {
+      "line": "Still time tonight. Today's Players is waiting.",
+      "title": "The Players",
+    },
+    {
+      "line": "Haven't had a go today? Players is still open.",
+      "title": "The Players",
+    },
+  ],
+  "playersPerfect Adam V": [
+    {
+      "line": "Adam V scored a perfect 10 on today's Players.",
+      "title": "A perfect 10 today",
+    },
+    {
+      "line": "Adam V just went 10/10 on Players.",
+      "title": "A perfect 10 today",
+    },
+    {
+      "line": "Perfect 10 for Adam V. That's how you do it.",
+      "title": "A perfect 10 today",
+    },
+  ],
+  "playersPerfect Adam V and Jof": [
+    {
+      "line": "Adam V and Jof scored a perfect 10 on today's Players.",
+      "title": "A perfect 10 today",
+    },
+    {
+      "line": "Adam V and Jof just went 10/10 on Players.",
+      "title": "A perfect 10 today",
+    },
+    {
+      "line": "Perfect 10 for Adam V and Jof. That's how you do it.",
+      "title": "A perfect 10 today",
+    },
+  ],
+  "playersPerfect Sam $& {gw} co": [
+    {
+      "line": "Sam $& {gw} co scored a perfect 10 on today's Players.",
+      "title": "A perfect 10 today",
+    },
+    {
+      "line": "Sam $& {gw} co just went 10/10 on Players.",
+      "title": "A perfect 10 today",
+    },
+    {
+      "line": "Perfect 10 for Sam $& {gw} co. That's how you do it.",
+      "title": "A perfect 10 today",
+    },
+  ],
+  "playersReady": [
+    {
+      "line": "New game ready for you.",
+      "title": "The Players",
+    },
+    {
+      "line": "Today's Players is up.",
+      "title": "The Players",
+    },
+    {
+      "line": "New Players game. Have a go.",
+      "title": "The Players",
+    },
+  ],
+  "playersWeekly Adam V 1": [
+    {
+      "line": "This week's winner was Adam V.",
+      "title": "This week's winner",
+    },
+    {
+      "line": "Adam V takes the Players week.",
+      "title": "This week's winner",
+    },
+    {
+      "line": "Weekly honours: Adam V.",
+      "title": "This week's winner",
+    },
+  ],
+  "playersWeekly Adam V 2": [
+    {
+      "line": "This week's winners were Adam V.",
+      "title": "This week's winners",
+    },
+    {
+      "line": "Adam V take the Players week.",
+      "title": "This week's winners",
+    },
+    {
+      "line": "Weekly honours: Adam V.",
+      "title": "This week's winners",
+    },
+  ],
+  "playersWeekly Adam V 5": [
+    {
+      "line": "This week's winners were Adam V.",
+      "title": "This week's winners",
+    },
+    {
+      "line": "Adam V take the Players week.",
+      "title": "This week's winners",
+    },
+    {
+      "line": "Weekly honours: Adam V.",
+      "title": "This week's winners",
+    },
+  ],
+  "playersWeekly Adam V and Jof 1": [
+    {
+      "line": "This week's winner was Adam V and Jof.",
+      "title": "This week's winner",
+    },
+    {
+      "line": "Adam V and Jof takes the Players week.",
+      "title": "This week's winner",
+    },
+    {
+      "line": "Weekly honours: Adam V and Jof.",
+      "title": "This week's winner",
+    },
+  ],
+  "playersWeekly Adam V and Jof 2": [
+    {
+      "line": "This week's winners were Adam V and Jof.",
+      "title": "This week's winners",
+    },
+    {
+      "line": "Adam V and Jof take the Players week.",
+      "title": "This week's winners",
+    },
+    {
+      "line": "Weekly honours: Adam V and Jof.",
+      "title": "This week's winners",
+    },
+  ],
+  "playersWeekly Adam V and Jof 5": [
+    {
+      "line": "This week's winners were Adam V and Jof.",
+      "title": "This week's winners",
+    },
+    {
+      "line": "Adam V and Jof take the Players week.",
+      "title": "This week's winners",
+    },
+    {
+      "line": "Weekly honours: Adam V and Jof.",
+      "title": "This week's winners",
+    },
+  ],
+  "playersWeekly Sam $& {gw} co 1": [
+    {
+      "line": "This week's winner was Sam $& {gw} co.",
+      "title": "This week's winner",
+    },
+    {
+      "line": "Sam $& {gw} co takes the Players week.",
+      "title": "This week's winner",
+    },
+    {
+      "line": "Weekly honours: Sam $& {gw} co.",
+      "title": "This week's winner",
+    },
+  ],
+  "playersWeekly Sam $& {gw} co 2": [
+    {
+      "line": "This week's winners were Sam $& {gw} co.",
+      "title": "This week's winners",
+    },
+    {
+      "line": "Sam $& {gw} co take the Players week.",
+      "title": "This week's winners",
+    },
+    {
+      "line": "Weekly honours: Sam $& {gw} co.",
+      "title": "This week's winners",
+    },
+  ],
+  "playersWeekly Sam $& {gw} co 5": [
+    {
+      "line": "This week's winners were Sam $& {gw} co.",
+      "title": "This week's winners",
+    },
+    {
+      "line": "Sam $& {gw} co take the Players week.",
+      "title": "This week's winners",
+    },
+    {
+      "line": "Weekly honours: Sam $& {gw} co.",
+      "title": "This week's winners",
+    },
+  ],
+  "scoreSheet": [
+    {
+      "line": "Your ten Predictions vs results",
+      "title": "Score Sheet",
+    },
+    {
+      "line": "Here's how your Predictions landed",
+      "title": "Score Sheet",
+    },
+    {
+      "line": "Ten Predictions. Ten results.",
+      "title": "Score Sheet",
+    },
+  ],
+  "startingSoon Saturday 1": [
+    {
+      "line": "First up, Arsenal v Bournemouth at 12:30.",
+      "title": "Gameweek 1 kicks off Saturday",
+    },
+    {
+      "line": "Arsenal v Bournemouth gets us going Saturday at 12:30.",
+      "title": "Gameweek 1 is coming",
+    },
+    {
+      "line": "Arsenal v Bournemouth kicks it off Saturday at 12:30.",
+      "title": "Next up, Gameweek 1",
+    },
+  ],
+  "startingSoon Saturday 38": [
+    {
+      "line": "First up, Arsenal v Bournemouth at 12:30.",
+      "title": "Gameweek 38 kicks off Saturday",
+    },
+    {
+      "line": "Arsenal v Bournemouth gets us going Saturday at 12:30.",
+      "title": "Gameweek 38 is coming",
+    },
+    {
+      "line": "Arsenal v Bournemouth kicks it off Saturday at 12:30.",
+      "title": "Next up, Gameweek 38",
+    },
+  ],
+  "startingSoon Saturday 7": [
+    {
+      "line": "First up, Arsenal v Bournemouth at 12:30.",
+      "title": "Gameweek 7 kicks off Saturday",
+    },
+    {
+      "line": "Arsenal v Bournemouth gets us going Saturday at 12:30.",
+      "title": "Gameweek 7 is coming",
+    },
+    {
+      "line": "Arsenal v Bournemouth kicks it off Saturday at 12:30.",
+      "title": "Next up, Gameweek 7",
+    },
+  ],
+  "startingSoon none 1": [
+    {
+      "line": "Picks lock 75 minutes before the first kick-off.",
+      "title": "Gameweek 1 is coming",
+    },
+    {
+      "line": "Picks lock 75 minutes before the first kick-off.",
+      "title": "Next up, Gameweek 1",
+    },
+  ],
+  "startingSoon none 38": [
+    {
+      "line": "Picks lock 75 minutes before the first kick-off.",
+      "title": "Gameweek 38 is coming",
+    },
+    {
+      "line": "Picks lock 75 minutes before the first kick-off.",
+      "title": "Next up, Gameweek 38",
+    },
+  ],
+  "startingSoon none 7": [
+    {
+      "line": "Picks lock 75 minutes before the first kick-off.",
+      "title": "Gameweek 7 is coming",
+    },
+    {
+      "line": "Picks lock 75 minutes before the first kick-off.",
+      "title": "Next up, Gameweek 7",
+    },
+  ],
+  "startingSoon today 1": [
+    {
+      "line": "First up, Arsenal v Bournemouth at 12:30.",
+      "title": "Gameweek 1 kicks off today",
+    },
+    {
+      "line": "Arsenal v Bournemouth gets us going today at 12:30.",
+      "title": "Gameweek 1 is coming",
+    },
+    {
+      "line": "Arsenal v Bournemouth kicks it off today at 12:30.",
+      "title": "Next up, Gameweek 1",
+    },
+  ],
+  "startingSoon today 38": [
+    {
+      "line": "First up, Arsenal v Bournemouth at 12:30.",
+      "title": "Gameweek 38 kicks off today",
+    },
+    {
+      "line": "Arsenal v Bournemouth gets us going today at 12:30.",
+      "title": "Gameweek 38 is coming",
+    },
+    {
+      "line": "Arsenal v Bournemouth kicks it off today at 12:30.",
+      "title": "Next up, Gameweek 38",
+    },
+  ],
+  "startingSoon today 7": [
+    {
+      "line": "First up, Arsenal v Bournemouth at 12:30.",
+      "title": "Gameweek 7 kicks off today",
+    },
+    {
+      "line": "Arsenal v Bournemouth gets us going today at 12:30.",
+      "title": "Gameweek 7 is coming",
+    },
+    {
+      "line": "Arsenal v Bournemouth kicks it off today at 12:30.",
+      "title": "Next up, Gameweek 7",
+    },
+  ],
+  "startingSoon tomorrow 1": [
+    {
+      "line": "First up, Arsenal v Bournemouth at 12:30.",
+      "title": "Gameweek 1 kicks off tomorrow",
+    },
+    {
+      "line": "Arsenal v Bournemouth gets us going tomorrow at 12:30.",
+      "title": "Gameweek 1 is coming",
+    },
+    {
+      "line": "Arsenal v Bournemouth kicks it off tomorrow at 12:30.",
+      "title": "Next up, Gameweek 1",
+    },
+  ],
+  "startingSoon tomorrow 38": [
+    {
+      "line": "First up, Arsenal v Bournemouth at 12:30.",
+      "title": "Gameweek 38 kicks off tomorrow",
+    },
+    {
+      "line": "Arsenal v Bournemouth gets us going tomorrow at 12:30.",
+      "title": "Gameweek 38 is coming",
+    },
+    {
+      "line": "Arsenal v Bournemouth kicks it off tomorrow at 12:30.",
+      "title": "Next up, Gameweek 38",
+    },
+  ],
+  "startingSoon tomorrow 7": [
+    {
+      "line": "First up, Arsenal v Bournemouth at 12:30.",
+      "title": "Gameweek 7 kicks off tomorrow",
+    },
+    {
+      "line": "Arsenal v Bournemouth gets us going tomorrow at 12:30.",
+      "title": "Gameweek 7 is coming",
+    },
+    {
+      "line": "Arsenal v Bournemouth kicks it off tomorrow at 12:30.",
+      "title": "Next up, Gameweek 7",
+    },
+  ],
+  "startingSoon undefined 1": [
+    {
+      "line": "Picks lock 75 minutes before the first kick-off.",
+      "title": "Gameweek 1 is coming",
+    },
+    {
+      "line": "Picks lock 75 minutes before the first kick-off.",
+      "title": "Next up, Gameweek 1",
+    },
+  ],
+  "startingSoon undefined 38": [
+    {
+      "line": "Picks lock 75 minutes before the first kick-off.",
+      "title": "Gameweek 38 is coming",
+    },
+    {
+      "line": "Picks lock 75 minutes before the first kick-off.",
+      "title": "Next up, Gameweek 38",
+    },
+  ],
+  "startingSoon undefined 7": [
+    {
+      "line": "Picks lock 75 minutes before the first kick-off.",
+      "title": "Gameweek 7 is coming",
+    },
+    {
+      "line": "Picks lock 75 minutes before the first kick-off.",
+      "title": "Next up, Gameweek 7",
+    },
+  ],
+  "verdict 0/0": "",
+  "verdict 0/10": "One to forget",
+  "verdict 0/12": "One to forget",
+  "verdict 0/4": "One to forget",
+  "verdict 0/9": "One to forget",
+  "verdict 1/0": "",
+  "verdict 1/10": "Tough gameweek",
+  "verdict 1/12": "Tough gameweek",
+  "verdict 1/4": "Better luck next week",
+  "verdict 1/9": "Tough gameweek",
+  "verdict 10/10": "Perfect gameweek!",
+  "verdict 10/12": "Great gameweek!",
+  "verdict 11/12": "So close to perfection!",
+  "verdict 12/12": "Perfect gameweek!",
+  "verdict 2/10": "Tough gameweek",
+  "verdict 2/12": "Tough gameweek",
+  "verdict 2/4": "Not bad!",
+  "verdict 2/9": "Tough gameweek",
+  "verdict 3/10": "Better luck next week",
+  "verdict 3/12": "Better luck next week",
+  "verdict 3/4": "So close to perfection!",
+  "verdict 3/9": "Better luck next week",
+  "verdict 4/10": "Better luck next week",
+  "verdict 4/12": "Better luck next week",
+  "verdict 4/4": "Perfect gameweek!",
+  "verdict 4/9": "Better luck next week",
+  "verdict 5/10": "Not bad!",
+  "verdict 5/12": "Better luck next week",
+  "verdict 5/9": "Solid performance",
+  "verdict 6/10": "Solid performance",
+  "verdict 6/12": "Not bad!",
+  "verdict 6/9": "Solid performance",
+  "verdict 7/10": "Solid performance",
+  "verdict 7/12": "Solid performance",
+  "verdict 7/9": "Great gameweek!",
+  "verdict 8/10": "Great gameweek!",
+  "verdict 8/12": "Solid performance",
+  "verdict 8/9": "So close to perfection!",
+  "verdict 9/10": "So close to perfection!",
+  "verdict 9/12": "Great gameweek!",
+  "verdict 9/9": "Perfect gameweek!",
+  "winner gw Adam V": [
+    {
+      "line": "Shout out to Adam V who won this game week.",
+      "title": "Game week shout out",
+    },
+    {
+      "line": "Game week belongs to Adam V.",
+      "title": "Game week shout out",
+    },
+    {
+      "line": "Hats off to Adam V — this week's winners.",
+      "title": "Game week shout out",
+    },
+  ],
+  "winner gw Adam V and Jof": [
+    {
+      "line": "Shout out to Adam V and Jof who won this game week.",
+      "title": "Game week shout out",
+    },
+    {
+      "line": "Game week belongs to Adam V and Jof.",
+      "title": "Game week shout out",
+    },
+    {
+      "line": "Hats off to Adam V and Jof — this week's winners.",
+      "title": "Game week shout out",
+    },
+  ],
+  "winner gw Sam $& {gw} co": [
+    {
+      "line": "Shout out to Sam $& {gw} co who won this game week.",
+      "title": "Game week shout out",
+    },
+    {
+      "line": "Game week belongs to Sam $& {gw} co.",
+      "title": "Game week shout out",
+    },
+    {
+      "line": "Hats off to Sam $& {gw} co — this week's winners.",
+      "title": "Game week shout out",
+    },
+  ],
+  "winner midweek-month Adam V": [
+    {
+      "line": "Adam V's looking pretty at the top of the monthly table. Doing great!",
+      "title": "Top of the table",
+    },
+    {
+      "line": "Adam V's topping the month. Keep going.",
+      "title": "Top of the table",
+    },
+    {
+      "line": "Monthly table: Adam V's out in front.",
+      "title": "Top of the table",
+    },
+  ],
+  "winner midweek-month Adam V and Jof": [
+    {
+      "line": "Adam V and Jof's looking pretty at the top of the monthly table. Doing great!",
+      "title": "Top of the table",
+    },
+    {
+      "line": "Adam V and Jof's topping the month. Keep going.",
+      "title": "Top of the table",
+    },
+    {
+      "line": "Monthly table: Adam V and Jof's out in front.",
+      "title": "Top of the table",
+    },
+  ],
+  "winner midweek-month Sam $& {gw} co": [
+    {
+      "line": "Sam $& {gw} co's looking pretty at the top of the monthly table. Doing great!",
+      "title": "Top of the table",
+    },
+    {
+      "line": "Sam $& {gw} co's topping the month. Keep going.",
+      "title": "Top of the table",
+    },
+    {
+      "line": "Monthly table: Sam $& {gw} co's out in front.",
+      "title": "Top of the table",
+    },
+  ],
+  "winner midweek-overall Adam V": [
+    {
+      "line": "Adam V's looking pretty at the top of the overall table. Doing great!",
+      "title": "Top of the table",
+    },
+    {
+      "line": "Adam V's sitting pretty overall.",
+      "title": "Top of the table",
+    },
+    {
+      "line": "Overall table: Adam V's the one to catch.",
+      "title": "Top of the table",
+    },
+  ],
+  "winner midweek-overall Adam V and Jof": [
+    {
+      "line": "Adam V and Jof's looking pretty at the top of the overall table. Doing great!",
+      "title": "Top of the table",
+    },
+    {
+      "line": "Adam V and Jof's sitting pretty overall.",
+      "title": "Top of the table",
+    },
+    {
+      "line": "Overall table: Adam V and Jof's the one to catch.",
+      "title": "Top of the table",
+    },
+  ],
+  "winner midweek-overall Sam $& {gw} co": [
+    {
+      "line": "Sam $& {gw} co's looking pretty at the top of the overall table. Doing great!",
+      "title": "Top of the table",
+    },
+    {
+      "line": "Sam $& {gw} co's sitting pretty overall.",
+      "title": "Top of the table",
+    },
+    {
+      "line": "Overall table: Sam $& {gw} co's the one to catch.",
+      "title": "Top of the table",
+    },
+  ],
+  "winner monthly Adam V": [
+    {
+      "line": "Shout out to Adam V who won this month.",
+      "title": "Monthly shout out",
+    },
+    {
+      "line": "Adam V own this month.",
+      "title": "Monthly shout out",
+    },
+    {
+      "line": "Monthly honours: Adam V.",
+      "title": "Monthly shout out",
+    },
+  ],
+  "winner monthly Adam V and Jof": [
+    {
+      "line": "Shout out to Adam V and Jof who won this month.",
+      "title": "Monthly shout out",
+    },
+    {
+      "line": "Adam V and Jof own this month.",
+      "title": "Monthly shout out",
+    },
+    {
+      "line": "Monthly honours: Adam V and Jof.",
+      "title": "Monthly shout out",
+    },
+  ],
+  "winner monthly Sam $& {gw} co": [
+    {
+      "line": "Shout out to Sam $& {gw} co who won this month.",
+      "title": "Monthly shout out",
+    },
+    {
+      "line": "Sam $& {gw} co own this month.",
+      "title": "Monthly shout out",
+    },
+    {
+      "line": "Monthly honours: Sam $& {gw} co.",
+      "title": "Monthly shout out",
+    },
+  ],
+  "winner season Adam V": [
+    {
+      "line": "Shout out to Adam V who won the overall season.",
+      "title": "Season shout out",
+    },
+    {
+      "line": "Adam V take the season.",
+      "title": "Season shout out",
+    },
+    {
+      "line": "Season done. Adam V are top of the league.",
+      "title": "Season shout out",
+    },
+  ],
+  "winner season Adam V and Jof": [
+    {
+      "line": "Shout out to Adam V and Jof who won the overall season.",
+      "title": "Season shout out",
+    },
+    {
+      "line": "Adam V and Jof take the season.",
+      "title": "Season shout out",
+    },
+    {
+      "line": "Season done. Adam V and Jof are top of the league.",
+      "title": "Season shout out",
+    },
+  ],
+  "winner season Sam $& {gw} co": [
+    {
+      "line": "Shout out to Sam $& {gw} co who won the overall season.",
+      "title": "Season shout out",
+    },
+    {
+      "line": "Sam $& {gw} co take the season.",
+      "title": "Season shout out",
+    },
+    {
+      "line": "Season done. Sam $& {gw} co are top of the league.",
+      "title": "Season shout out",
+    },
+  ],
+  "youreIn open 1": [
+    {
+      "line": "Make sure everybody in your Mini Leagues has made their Predictions",
+      "title": "You're in",
+    },
+    {
+      "line": "Your Mini Leagues are still waiting on a few Predictions",
+      "title": "You're in",
+    },
+    {
+      "line": "Nudge your Mini Leagues — there's still time",
+      "title": "Locked in",
+    },
+  ],
+  "youreIn open 38": [
+    {
+      "line": "Make sure everybody in your Mini Leagues has made their Predictions",
+      "title": "You're in",
+    },
+    {
+      "line": "Your Mini Leagues are still waiting on a few Predictions",
+      "title": "You're in",
+    },
+    {
+      "line": "Nudge your Mini Leagues — there's still time",
+      "title": "Locked in",
+    },
+  ],
+  "youreIn open 7": [
+    {
+      "line": "Make sure everybody in your Mini Leagues has made their Predictions",
+      "title": "You're in",
+    },
+    {
+      "line": "Your Mini Leagues are still waiting on a few Predictions",
+      "title": "You're in",
+    },
+    {
+      "line": "Nudge your Mini Leagues — there's still time",
+      "title": "Locked in",
+    },
+  ],
+  "youreIn soon 1": [
+    {
+      "line": "Gameweek 1 starting soon!",
+      "title": "You're in",
+    },
+    {
+      "line": "First teams are nearly out",
+      "title": "You're in",
+    },
+    {
+      "line": "Gameweek 1 is almost here",
+      "title": "Locked in",
+    },
+  ],
+  "youreIn soon 38": [
+    {
+      "line": "Gameweek 38 starting soon!",
+      "title": "You're in",
+    },
+    {
+      "line": "First teams are nearly out",
+      "title": "You're in",
+    },
+    {
+      "line": "Gameweek 38 is almost here",
+      "title": "Locked in",
+    },
+  ],
+  "youreIn soon 7": [
+    {
+      "line": "Gameweek 7 starting soon!",
+      "title": "You're in",
+    },
+    {
+      "line": "First teams are nearly out",
+      "title": "You're in",
+    },
+    {
+      "line": "Gameweek 7 is almost here",
+      "title": "Locked in",
+    },
+  ],
+}
+`;
+
+exports[`card copy golden output > pinned card copy is unchanged 1`] = `
+{
+  "closes 30s": "Gameweek 9: Closes in 1m",
+  "closes null": "Gameweek 9: Predictions open",
+  "closes passed": "Gameweek 9: Deadline passed",
+  "coming soon | score 6/10 | leagues 0": {
+    "action": "roundUp",
+    "actionLabel": "View the round-up",
+    "subtitle": "Gameweek 9: 6/10",
+    "title": "Gameweek 10 coming soon",
+  },
+  "coming soon | score 6/10 | leagues 1": {
+    "action": "roundUp",
+    "actionLabel": "View the round-up",
+    "subtitle": "Gameweek 9: 6/10",
+    "title": "Gameweek 10 coming soon",
+  },
+  "coming soon | score 6/10 | leagues 2": {
+    "action": "roundUp",
+    "actionLabel": "View the round-up",
+    "subtitle": "Gameweek 9: 6/10",
+    "title": "Gameweek 10 coming soon",
+  },
+  "coming soon | score 6/10 | leagues 3": {
+    "action": "roundUp",
+    "actionLabel": "View the round-up",
+    "subtitle": "Gameweek 9: 6/10",
+    "title": "Gameweek 10 coming soon",
+  },
+  "coming soon | score null | leagues 0": {
+    "action": "roundUp",
+    "actionLabel": "View the round-up",
+    "subtitle": "Gameweek 9 is complete",
+    "title": "Gameweek 10 coming soon",
+  },
+  "coming soon | score null | leagues 1": {
+    "action": "roundUp",
+    "actionLabel": "View the round-up",
+    "subtitle": "Gameweek 9 is complete",
+    "title": "Gameweek 10 coming soon",
+  },
+  "coming soon | score null | leagues 2": {
+    "action": "roundUp",
+    "actionLabel": "View the round-up",
+    "subtitle": "Gameweek 9 is complete",
+    "title": "Gameweek 10 coming soon",
+  },
+  "coming soon | score null | leagues 3": {
+    "action": "roundUp",
+    "actionLabel": "View the round-up",
+    "subtitle": "Gameweek 9 is complete",
+    "title": "Gameweek 10 coming soon",
+  },
+  "locked closed no kickoff | score 6/10 | leagues 0": {
+    "action": "viewPicks",
+    "actionLabel": "Your Predictions",
+    "subtitle": "Gameweek 9: Kicks off soon",
+    "title": "You're in",
+  },
+  "locked closed no kickoff | score 6/10 | leagues 1": {
+    "action": "viewPicks",
+    "actionLabel": "Your Predictions",
+    "subtitle": "Gameweek 9: Kicks off soon",
+    "title": "You're in",
+  },
+  "locked closed no kickoff | score 6/10 | leagues 2": {
+    "action": "viewPicks",
+    "actionLabel": "Your Predictions",
+    "subtitle": "Gameweek 9: Kicks off soon",
+    "title": "You're in",
+  },
+  "locked closed no kickoff | score 6/10 | leagues 3": {
+    "action": "viewPicks",
+    "actionLabel": "Your Predictions",
+    "subtitle": "Gameweek 9: Kicks off soon",
+    "title": "You're in",
+  },
+  "locked closed no kickoff | score null | leagues 0": {
+    "action": "viewPicks",
+    "actionLabel": "Your Predictions",
+    "subtitle": "Gameweek 9: Kicks off soon",
+    "title": "You're in",
+  },
+  "locked closed no kickoff | score null | leagues 1": {
+    "action": "viewPicks",
+    "actionLabel": "Your Predictions",
+    "subtitle": "Gameweek 9: Kicks off soon",
+    "title": "You're in",
+  },
+  "locked closed no kickoff | score null | leagues 2": {
+    "action": "viewPicks",
+    "actionLabel": "Your Predictions",
+    "subtitle": "Gameweek 9: Kicks off soon",
+    "title": "You're in",
+  },
+  "locked closed no kickoff | score null | leagues 3": {
+    "action": "viewPicks",
+    "actionLabel": "Your Predictions",
+    "subtitle": "Gameweek 9: Kicks off soon",
+    "title": "You're in",
+  },
+  "locked closed | score 6/10 | leagues 0": {
+    "action": "viewPicks",
+    "actionLabel": "Your Predictions",
+    "subtitle": "Gameweek 9: Kicks off Saturday, 11:00",
+    "title": "You're in",
+  },
+  "locked closed | score 6/10 | leagues 1": {
+    "action": "viewPicks",
+    "actionLabel": "Your Predictions",
+    "subtitle": "Gameweek 9: Kicks off Saturday, 11:00",
+    "title": "You're in",
+  },
+  "locked closed | score 6/10 | leagues 2": {
+    "action": "viewPicks",
+    "actionLabel": "Your Predictions",
+    "subtitle": "Gameweek 9: Kicks off Saturday, 11:00",
+    "title": "You're in",
+  },
+  "locked closed | score 6/10 | leagues 3": {
+    "action": "viewPicks",
+    "actionLabel": "Your Predictions",
+    "subtitle": "Gameweek 9: Kicks off Saturday, 11:00",
+    "title": "You're in",
+  },
+  "locked closed | score null | leagues 0": {
+    "action": "viewPicks",
+    "actionLabel": "Your Predictions",
+    "subtitle": "Gameweek 9: Kicks off Saturday, 11:00",
+    "title": "You're in",
+  },
+  "locked closed | score null | leagues 1": {
+    "action": "viewPicks",
+    "actionLabel": "Your Predictions",
+    "subtitle": "Gameweek 9: Kicks off Saturday, 11:00",
+    "title": "You're in",
+  },
+  "locked closed | score null | leagues 2": {
+    "action": "viewPicks",
+    "actionLabel": "Your Predictions",
+    "subtitle": "Gameweek 9: Kicks off Saturday, 11:00",
+    "title": "You're in",
+  },
+  "locked closed | score null | leagues 3": {
+    "action": "viewPicks",
+    "actionLabel": "Your Predictions",
+    "subtitle": "Gameweek 9: Kicks off Saturday, 11:00",
+    "title": "You're in",
+  },
+  "locked open | score 6/10 | leagues 0": {
+    "action": "viewPicks",
+    "actionLabel": "Your Predictions",
+    "subtitle": "Make sure everybody in your Mini Leagues has made their predictions",
+    "title": "You're in",
+  },
+  "locked open | score 6/10 | leagues 1": {
+    "action": "viewPicks",
+    "actionLabel": "Your Predictions",
+    "subtitle": "Make sure everybody in your Mini Leagues has made their predictions",
+    "title": "You're in",
+  },
+  "locked open | score 6/10 | leagues 2": {
+    "action": "seeMissing",
+    "actionLabel": "See who's missing",
+    "subtitle": "Make sure everybody in your Mini Leagues has made their predictions",
+    "title": "You're in",
+  },
+  "locked open | score 6/10 | leagues 3": {
+    "action": "viewPicks",
+    "actionLabel": "Your Predictions",
+    "subtitle": "Everyone in your Mini Leagues is in",
+    "title": "You're in",
+  },
+  "locked open | score null | leagues 0": {
+    "action": "viewPicks",
+    "actionLabel": "Your Predictions",
+    "subtitle": "Make sure everybody in your Mini Leagues has made their predictions",
+    "title": "You're in",
+  },
+  "locked open | score null | leagues 1": {
+    "action": "viewPicks",
+    "actionLabel": "Your Predictions",
+    "subtitle": "Make sure everybody in your Mini Leagues has made their predictions",
+    "title": "You're in",
+  },
+  "locked open | score null | leagues 2": {
+    "action": "seeMissing",
+    "actionLabel": "See who's missing",
+    "subtitle": "Make sure everybody in your Mini Leagues has made their predictions",
+    "title": "You're in",
+  },
+  "locked open | score null | leagues 3": {
+    "action": "viewPicks",
+    "actionLabel": "Your Predictions",
+    "subtitle": "Everyone in your Mini Leagues is in",
+    "title": "You're in",
+  },
+  "locked starting soon | score 6/10 | leagues 0": {
+    "action": "viewPicks",
+    "actionLabel": "Your Predictions",
+    "countdown": "2h 00m 00s",
+    "countdownLabel": "FIRST TEAMS IN",
+    "subtitle": "Gameweek 9 starting soon!",
+    "title": "You're in",
+  },
+  "locked starting soon | score 6/10 | leagues 1": {
+    "action": "viewPicks",
+    "actionLabel": "Your Predictions",
+    "countdown": "2h 00m 00s",
+    "countdownLabel": "FIRST TEAMS IN",
+    "subtitle": "Gameweek 9 starting soon!",
+    "title": "You're in",
+  },
+  "locked starting soon | score 6/10 | leagues 2": {
+    "action": "viewPicks",
+    "actionLabel": "Your Predictions",
+    "countdown": "2h 00m 00s",
+    "countdownLabel": "FIRST TEAMS IN",
+    "subtitle": "Gameweek 9 starting soon!",
+    "title": "You're in",
+  },
+  "locked starting soon | score 6/10 | leagues 3": {
+    "action": "viewPicks",
+    "actionLabel": "Your Predictions",
+    "countdown": "2h 00m 00s",
+    "countdownLabel": "FIRST TEAMS IN",
+    "subtitle": "Gameweek 9 starting soon!",
+    "title": "You're in",
+  },
+  "locked starting soon | score null | leagues 0": {
+    "action": "viewPicks",
+    "actionLabel": "Your Predictions",
+    "countdown": "2h 00m 00s",
+    "countdownLabel": "FIRST TEAMS IN",
+    "subtitle": "Gameweek 9 starting soon!",
+    "title": "You're in",
+  },
+  "locked starting soon | score null | leagues 1": {
+    "action": "viewPicks",
+    "actionLabel": "Your Predictions",
+    "countdown": "2h 00m 00s",
+    "countdownLabel": "FIRST TEAMS IN",
+    "subtitle": "Gameweek 9 starting soon!",
+    "title": "You're in",
+  },
+  "locked starting soon | score null | leagues 2": {
+    "action": "viewPicks",
+    "actionLabel": "Your Predictions",
+    "countdown": "2h 00m 00s",
+    "countdownLabel": "FIRST TEAMS IN",
+    "subtitle": "Gameweek 9 starting soon!",
+    "title": "You're in",
+  },
+  "locked starting soon | score null | leagues 3": {
+    "action": "viewPicks",
+    "actionLabel": "Your Predictions",
+    "countdown": "2h 00m 00s",
+    "countdownLabel": "FIRST TEAMS IN",
+    "subtitle": "Gameweek 9 starting soon!",
+    "title": "You're in",
+  },
+  "missed kickoff | score 6/10 | leagues 0": {
+    "action": null,
+    "actionLabel": null,
+    "subtitle": "Gameweek 9 kicks off at Saturday, 15:00",
+    "title": "Deadline passed",
+  },
+  "missed kickoff | score 6/10 | leagues 1": {
+    "action": null,
+    "actionLabel": null,
+    "subtitle": "Gameweek 9 kicks off at Saturday, 15:00",
+    "title": "Deadline passed",
+  },
+  "missed kickoff | score 6/10 | leagues 2": {
+    "action": null,
+    "actionLabel": null,
+    "subtitle": "Gameweek 9 kicks off at Saturday, 15:00",
+    "title": "Deadline passed",
+  },
+  "missed kickoff | score 6/10 | leagues 3": {
+    "action": null,
+    "actionLabel": null,
+    "subtitle": "Gameweek 9 kicks off at Saturday, 15:00",
+    "title": "Deadline passed",
+  },
+  "missed kickoff | score null | leagues 0": {
+    "action": null,
+    "actionLabel": null,
+    "subtitle": "Gameweek 9 kicks off at Saturday, 15:00",
+    "title": "Deadline passed",
+  },
+  "missed kickoff | score null | leagues 1": {
+    "action": null,
+    "actionLabel": null,
+    "subtitle": "Gameweek 9 kicks off at Saturday, 15:00",
+    "title": "Deadline passed",
+  },
+  "missed kickoff | score null | leagues 2": {
+    "action": null,
+    "actionLabel": null,
+    "subtitle": "Gameweek 9 kicks off at Saturday, 15:00",
+    "title": "Deadline passed",
+  },
+  "missed kickoff | score null | leagues 3": {
+    "action": null,
+    "actionLabel": null,
+    "subtitle": "Gameweek 9 kicks off at Saturday, 15:00",
+    "title": "Deadline passed",
+  },
+  "missed no kickoff | score 6/10 | leagues 0": {
+    "action": null,
+    "actionLabel": null,
+    "subtitle": "Gameweek 9 kicks off soon",
+    "title": "Deadline passed",
+  },
+  "missed no kickoff | score 6/10 | leagues 1": {
+    "action": null,
+    "actionLabel": null,
+    "subtitle": "Gameweek 9 kicks off soon",
+    "title": "Deadline passed",
+  },
+  "missed no kickoff | score 6/10 | leagues 2": {
+    "action": null,
+    "actionLabel": null,
+    "subtitle": "Gameweek 9 kicks off soon",
+    "title": "Deadline passed",
+  },
+  "missed no kickoff | score 6/10 | leagues 3": {
+    "action": null,
+    "actionLabel": null,
+    "subtitle": "Gameweek 9 kicks off soon",
+    "title": "Deadline passed",
+  },
+  "missed no kickoff | score null | leagues 0": {
+    "action": null,
+    "actionLabel": null,
+    "subtitle": "Gameweek 9 kicks off soon",
+    "title": "Deadline passed",
+  },
+  "missed no kickoff | score null | leagues 1": {
+    "action": null,
+    "actionLabel": null,
+    "subtitle": "Gameweek 9 kicks off soon",
+    "title": "Deadline passed",
+  },
+  "missed no kickoff | score null | leagues 2": {
+    "action": null,
+    "actionLabel": null,
+    "subtitle": "Gameweek 9 kicks off soon",
+    "title": "Deadline passed",
+  },
+  "missed no kickoff | score null | leagues 3": {
+    "action": null,
+    "actionLabel": null,
+    "subtitle": "Gameweek 9 kicks off soon",
+    "title": "Deadline passed",
+  },
+  "predict 10m | score 6/10 | leagues 0": {
+    "action": "predict",
+    "actionLabel": "Submit your Predictions",
+    "subtitle": "Gameweek 9: Closes in 10m",
+    "title": "Don't miss the deadline!",
+  },
+  "predict 10m | score 6/10 | leagues 1": {
+    "action": "predict",
+    "actionLabel": "Submit your Predictions",
+    "subtitle": "Gameweek 9: Closes in 10m",
+    "title": "Don't miss the deadline!",
+  },
+  "predict 10m | score 6/10 | leagues 2": {
+    "action": "predict",
+    "actionLabel": "Submit your Predictions",
+    "subtitle": "Gameweek 9: Closes in 10m",
+    "title": "Don't miss the deadline!",
+  },
+  "predict 10m | score 6/10 | leagues 3": {
+    "action": "predict",
+    "actionLabel": "Submit your Predictions",
+    "subtitle": "Gameweek 9: Closes in 10m",
+    "title": "Don't miss the deadline!",
+  },
+  "predict 10m | score null | leagues 0": {
+    "action": "predict",
+    "actionLabel": "Submit your Predictions",
+    "subtitle": "Gameweek 9: Closes in 10m",
+    "title": "Don't miss the deadline!",
+  },
+  "predict 10m | score null | leagues 1": {
+    "action": "predict",
+    "actionLabel": "Submit your Predictions",
+    "subtitle": "Gameweek 9: Closes in 10m",
+    "title": "Don't miss the deadline!",
+  },
+  "predict 10m | score null | leagues 2": {
+    "action": "predict",
+    "actionLabel": "Submit your Predictions",
+    "subtitle": "Gameweek 9: Closes in 10m",
+    "title": "Don't miss the deadline!",
+  },
+  "predict 10m | score null | leagues 3": {
+    "action": "predict",
+    "actionLabel": "Submit your Predictions",
+    "subtitle": "Gameweek 9: Closes in 10m",
+    "title": "Don't miss the deadline!",
+  },
+  "predict 2d | score 6/10 | leagues 0": {
+    "action": "predict",
+    "actionLabel": "Submit your Predictions",
+    "subtitle": "Gameweek 9: Closes in 2d 2h",
+    "title": "Don't miss the deadline!",
+  },
+  "predict 2d | score 6/10 | leagues 1": {
+    "action": "predict",
+    "actionLabel": "Submit your Predictions",
+    "subtitle": "Gameweek 9: Closes in 2d 2h",
+    "title": "Don't miss the deadline!",
+  },
+  "predict 2d | score 6/10 | leagues 2": {
+    "action": "predict",
+    "actionLabel": "Submit your Predictions",
+    "subtitle": "Gameweek 9: Closes in 2d 2h",
+    "title": "Don't miss the deadline!",
+  },
+  "predict 2d | score 6/10 | leagues 3": {
+    "action": "predict",
+    "actionLabel": "Submit your Predictions",
+    "subtitle": "Gameweek 9: Closes in 2d 2h",
+    "title": "Don't miss the deadline!",
+  },
+  "predict 2d | score null | leagues 0": {
+    "action": "predict",
+    "actionLabel": "Submit your Predictions",
+    "subtitle": "Gameweek 9: Closes in 2d 2h",
+    "title": "Don't miss the deadline!",
+  },
+  "predict 2d | score null | leagues 1": {
+    "action": "predict",
+    "actionLabel": "Submit your Predictions",
+    "subtitle": "Gameweek 9: Closes in 2d 2h",
+    "title": "Don't miss the deadline!",
+  },
+  "predict 2d | score null | leagues 2": {
+    "action": "predict",
+    "actionLabel": "Submit your Predictions",
+    "subtitle": "Gameweek 9: Closes in 2d 2h",
+    "title": "Don't miss the deadline!",
+  },
+  "predict 2d | score null | leagues 3": {
+    "action": "predict",
+    "actionLabel": "Submit your Predictions",
+    "subtitle": "Gameweek 9: Closes in 2d 2h",
+    "title": "Don't miss the deadline!",
+  },
+  "predict 3h | score 6/10 | leagues 0": {
+    "action": "predict",
+    "actionLabel": "Submit your Predictions",
+    "subtitle": "Gameweek 9: Closes in 3h 30m",
+    "title": "Don't miss the deadline!",
+  },
+  "predict 3h | score 6/10 | leagues 1": {
+    "action": "predict",
+    "actionLabel": "Submit your Predictions",
+    "subtitle": "Gameweek 9: Closes in 3h 30m",
+    "title": "Don't miss the deadline!",
+  },
+  "predict 3h | score 6/10 | leagues 2": {
+    "action": "predict",
+    "actionLabel": "Submit your Predictions",
+    "subtitle": "Gameweek 9: Closes in 3h 30m",
+    "title": "Don't miss the deadline!",
+  },
+  "predict 3h | score 6/10 | leagues 3": {
+    "action": "predict",
+    "actionLabel": "Submit your Predictions",
+    "subtitle": "Gameweek 9: Closes in 3h 30m",
+    "title": "Don't miss the deadline!",
+  },
+  "predict 3h | score null | leagues 0": {
+    "action": "predict",
+    "actionLabel": "Submit your Predictions",
+    "subtitle": "Gameweek 9: Closes in 3h 30m",
+    "title": "Don't miss the deadline!",
+  },
+  "predict 3h | score null | leagues 1": {
+    "action": "predict",
+    "actionLabel": "Submit your Predictions",
+    "subtitle": "Gameweek 9: Closes in 3h 30m",
+    "title": "Don't miss the deadline!",
+  },
+  "predict 3h | score null | leagues 2": {
+    "action": "predict",
+    "actionLabel": "Submit your Predictions",
+    "subtitle": "Gameweek 9: Closes in 3h 30m",
+    "title": "Don't miss the deadline!",
+  },
+  "predict 3h | score null | leagues 3": {
+    "action": "predict",
+    "actionLabel": "Submit your Predictions",
+    "subtitle": "Gameweek 9: Closes in 3h 30m",
+    "title": "Don't miss the deadline!",
+  },
+  "predict no deadline | score 6/10 | leagues 0": {
+    "action": "predict",
+    "actionLabel": "Submit your Predictions",
+    "subtitle": "Gameweek 9: Predictions open",
+    "title": "Don't miss the deadline!",
+  },
+  "predict no deadline | score 6/10 | leagues 1": {
+    "action": "predict",
+    "actionLabel": "Submit your Predictions",
+    "subtitle": "Gameweek 9: Predictions open",
+    "title": "Don't miss the deadline!",
+  },
+  "predict no deadline | score 6/10 | leagues 2": {
+    "action": "predict",
+    "actionLabel": "Submit your Predictions",
+    "subtitle": "Gameweek 9: Predictions open",
+    "title": "Don't miss the deadline!",
+  },
+  "predict no deadline | score 6/10 | leagues 3": {
+    "action": "predict",
+    "actionLabel": "Submit your Predictions",
+    "subtitle": "Gameweek 9: Predictions open",
+    "title": "Don't miss the deadline!",
+  },
+  "predict no deadline | score null | leagues 0": {
+    "action": "predict",
+    "actionLabel": "Submit your Predictions",
+    "subtitle": "Gameweek 9: Predictions open",
+    "title": "Don't miss the deadline!",
+  },
+  "predict no deadline | score null | leagues 1": {
+    "action": "predict",
+    "actionLabel": "Submit your Predictions",
+    "subtitle": "Gameweek 9: Predictions open",
+    "title": "Don't miss the deadline!",
+  },
+  "predict no deadline | score null | leagues 2": {
+    "action": "predict",
+    "actionLabel": "Submit your Predictions",
+    "subtitle": "Gameweek 9: Predictions open",
+    "title": "Don't miss the deadline!",
+  },
+  "predict no deadline | score null | leagues 3": {
+    "action": "predict",
+    "actionLabel": "Submit your Predictions",
+    "subtitle": "Gameweek 9: Predictions open",
+    "title": "Don't miss the deadline!",
+  },
+  "ready | score 6/10 | leagues 0": {
+    "action": "moveOn",
+    "actionLabel": "Move to Gameweek 10",
+    "subtitle": "Gameweek 9: 6/10",
+    "title": "Gameweek 10 is here",
+  },
+  "ready | score 6/10 | leagues 1": {
+    "action": "moveOn",
+    "actionLabel": "Move to Gameweek 10",
+    "subtitle": "Gameweek 9: 6/10",
+    "title": "Gameweek 10 is here",
+  },
+  "ready | score 6/10 | leagues 2": {
+    "action": "moveOn",
+    "actionLabel": "Move to Gameweek 10",
+    "subtitle": "Gameweek 9: 6/10",
+    "title": "Gameweek 10 is here",
+  },
+  "ready | score 6/10 | leagues 3": {
+    "action": "moveOn",
+    "actionLabel": "Move to Gameweek 10",
+    "subtitle": "Gameweek 9: 6/10",
+    "title": "Gameweek 10 is here",
+  },
+  "ready | score null | leagues 0": {
+    "action": "moveOn",
+    "actionLabel": "Move to Gameweek 10",
+    "subtitle": "Gameweek 9 is complete",
+    "title": "Gameweek 10 is here",
+  },
+  "ready | score null | leagues 1": {
+    "action": "moveOn",
+    "actionLabel": "Move to Gameweek 10",
+    "subtitle": "Gameweek 9 is complete",
+    "title": "Gameweek 10 is here",
+  },
+  "ready | score null | leagues 2": {
+    "action": "moveOn",
+    "actionLabel": "Move to Gameweek 10",
+    "subtitle": "Gameweek 9 is complete",
+    "title": "Gameweek 10 is here",
+  },
+  "ready | score null | leagues 3": {
+    "action": "moveOn",
+    "actionLabel": "Move to Gameweek 10",
+    "subtitle": "Gameweek 9 is complete",
+    "title": "Gameweek 10 is here",
+  },
+}
+`;
