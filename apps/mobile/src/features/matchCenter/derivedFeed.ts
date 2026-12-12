@@ -623,57 +623,63 @@ function availableStatKinds(stats: SeasonStatFacts): StatMomentKind[] {
 
 function statCard(kind: StatMomentKind, at: number, stats: SeasonStatFacts): FeedItem | null {
   if (kind === 'draws' && stats.drawPct != null) {
+    // The title doubles as the eyebrow; both come from the catalog.
+    const copy = pickCopy(drawsCopy(stats.drawPct), 'stat:draws');
     return card({
       id: 'stat:draws',
       sortAt: at,
       kind: 'league-event',
-      eyebrow: 'Draws this season',
-      title: 'Draws this season',
-      body: pickCopy(drawsCopy(stats.drawPct), 'stat:draws').line,
+      eyebrow: copy.title,
+      title: copy.title,
+      body: copy.line,
       link: null,
     });
   }
   if (kind === 'away' && stats.awayPct != null) {
+    const copy = pickCopy(awayWinsCopy(stats.awayPct), 'stat:away');
     return card({
       id: 'stat:away',
       sortAt: at,
       kind: 'league-event',
-      eyebrow: 'Away wins this season',
-      title: 'Away wins this season',
-      body: pickCopy(awayWinsCopy(stats.awayPct), 'stat:away').line,
+      eyebrow: copy.title,
+      title: copy.title,
+      body: copy.line,
       link: null,
     });
   }
   if (kind === 'missed' && stats.mostMissed) {
+    const copy = pickCopy(mostMissedCopy(stats.mostMissed.name, stats.mostMissed.pct), 'stat:missed');
     return card({
       id: 'stat:missed',
       sortAt: at,
       kind: 'league-event',
-      eyebrow: 'Most missed',
-      title: 'Most missed',
-      body: pickCopy(mostMissedCopy(stats.mostMissed.name, stats.mostMissed.pct), 'stat:missed').line,
+      eyebrow: copy.title,
+      title: copy.title,
+      body: copy.line,
       link: null,
     });
   }
   if (kind === 'easiest' && stats.easiest) {
+    const copy = pickCopy(easiestTeamCopy(stats.easiest.name, stats.easiest.pct), 'stat:easiest');
     return card({
       id: 'stat:easiest',
       sortAt: at,
       kind: 'league-event',
-      eyebrow: 'Easiest team',
-      title: 'Easiest team',
-      body: pickCopy(easiestTeamCopy(stats.easiest.name, stats.easiest.pct), 'stat:easiest').line,
+      eyebrow: copy.title,
+      title: copy.title,
+      body: copy.line,
       link: null,
     });
   }
   if (kind === 'late' && stats.lastMinuteHero) {
+    const copy = pickCopy(lastMinuteCopy(stats.lastMinuteHero.name), 'stat:late');
     return card({
       id: 'stat:late',
       sortAt: at,
       kind: 'league-event',
-      eyebrow: 'Last minute heroes',
-      title: 'Last minute heroes',
-      body: pickCopy(lastMinuteCopy(stats.lastMinuteHero.name), 'stat:late').line,
+      eyebrow: copy.title,
+      title: copy.title,
+      body: copy.line,
       link: null,
     });
   }

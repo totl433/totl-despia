@@ -1,4 +1,5 @@
 import type { ReactionSummary } from '../../hooks/useLeagueChatReactions';
+import { firstCopy } from '../../copy/catalog';
 import { formatCountdownShort } from '../../lib/dateTime';
 import type { FeedItem, FeedKind } from '../matchCenter/feed';
 import type { GameweekPin } from '../../lib/gameweekState';
@@ -148,15 +149,15 @@ export function fitReactionChips(
  * Days and hours over a day, hours and minutes over an hour, then minutes.
  */
 export function predictionsClosesLine(gw: number, deadlineMs: number | null, nowMs: number): string {
-  if (deadlineMs == null) return `Gameweek ${gw}: Predictions open`;
+  if (deadlineMs == null) return firstCopy('X01', 'closesNoDeadline', { gw }).line;
   const left = deadlineMs - nowMs;
-  if (left <= 0) return `Gameweek ${gw}: Deadline passed`;
+  if (left <= 0) return firstCopy('X01', 'closesPassed', { gw }).line;
   const minutes = Math.floor(left / 60_000);
   const days = Math.floor(minutes / 1440);
   const hours = Math.floor((minutes % 1440) / 60);
   const mins = minutes % 60;
   const span = days > 0 ? `${days}d ${hours}h` : hours > 0 ? `${hours}h ${mins}m` : `${Math.max(1, mins)}m`;
-  return `Gameweek ${gw}: Closes in ${span}`;
+  return firstCopy('X01', 'closesIn', { gw, span }).line;
 }
 
 /** "Friday, 21:00" in the viewer's time zone: the full day, as the pinned cards name it. */
@@ -210,53 +211,58 @@ export function pinnedCardCopy(
   countdownLabel?: string | null;
   countdown?: string | null;
 } {
-  const lastWeek = (gw: number) => (scoreLabel ? `Gameweek ${gw}: ${scoreLabel}` : `Gameweek ${gw} is complete`);
+  // Copy: catalog card X01, one slot per state below (first variant only).
+  const lastWeek = (gw: number) =>
+    scoreLabel ? firstCopy('X01', 'lastWeekScore', { gw, score: scoreLabel }).line : firstCopy('X01', 'lastWeekComplete', { gw }).line;
+  const card = (slot: string, values: Record<string, string | number> = {}) => {
+    const copy = firstCopy('X01', slot, values);
+    return { title: copy.title, subtitle: copy.line, actionLabel: copy.button || null, countdownLabel: copy.label || null };
+  };
   switch (pin.kind) {
-    case 'predict':
-      return { title: "Don't miss the deadline!", subtitle: predictionsClosesLine(pin.gw, pin.deadlineMs, nowMs), action: 'predict', actionLabel: 'Submit your Predictions' };
-    case 'missed':
-      return {
-        title: 'Deadline passed',
-        subtitle: pin.kickoffMs != null ? `Gameweek ${pin.gw} kicks off at ${dayAndTime(pin.kickoffMs)}` : `Gameweek ${pin.gw} kicks off soon`,
-        action: null,
-        actionLabel: null,
-      };
+    case 'predict': {
+      const { title, subtitle, actionLabel } = card('predict', { closes: predictionsClosesLine(pin.gw, pin.deadlineMs, nowMs) });
+      return { title, subtitle, action: 'predict', actionLabel };
+    }
+    case 'missed': {
+      const { title, subtitle } =
+        pin.kickoffMs != null ? card('missedKickoff', { gw: pin.gw, kickoff: dayAndTime(pin.kickoffMs) }) : card('missedNoKickoff', { gw: pin.gw });
+      return { title, subtitle, action: null, actionLabel: null };
+    }
     case 'locked': {
       if (lockedStartingSoon(pin, nowMs) && pin.deadlineMs != null) {
+        const { title, subtitle, actionLabel, countdownLabel } = card('lockedStartingSoon', { gw: pin.gw });
         return {
-          title: "You're in",
-          subtitle: `Gameweek ${pin.gw} starting soon!`,
+          title,
+          subtitle,
           action: 'viewPicks',
-          actionLabel: 'Your Predictions',
-          countdownLabel: 'FIRST TEAMS IN',
+          actionLabel,
+          countdownLabel,
           countdown: formatCountdownShort(pin.deadlineMs - nowMs),
         };
       }
       const picksStillOpen = pin.deadlineMs != null && nowMs < pin.deadlineMs;
       if (picksStillOpen && leagues && leagues.leagueCount > 0) {
-        return leagues.missingCount > 0
-          ? {
-              title: "You're in",
-              subtitle: 'Make sure everybody in your Mini Leagues has made their predictions',
-              action: 'seeMissing',
-              actionLabel: "See who's missing",
-            }
-          : { title: "You're in", subtitle: 'Everyone in your Mini Leagues is in', action: 'viewPicks', actionLabel: 'Your Predictions' };
+        if (leagues.missingCount > 0) {
+          const { title, subtitle, actionLabel } = card('lockedLeaguesMissing');
+          return { title, subtitle, action: 'seeMissing', actionLabel };
+        }
+        const { title, subtitle, actionLabel } = card('lockedLeaguesAllIn');
+        return { title, subtitle, action: 'viewPicks', actionLabel };
       }
-      return {
-        title: "You're in",
-        subtitle: picksStillOpen
-          ? 'Make sure everybody in your Mini Leagues has made their predictions'
-          : pin.kickoffMs != null
-            ? `Gameweek ${pin.gw}: Kicks off ${dayAndTime(pin.kickoffMs)}`
-            : `Gameweek ${pin.gw}: Kicks off soon`,
-        action: 'viewPicks',
-        actionLabel: 'Your Predictions',
-      };
+      const { title, subtitle, actionLabel } = picksStillOpen
+        ? card('lockedOpen')
+        : pin.kickoffMs != null
+          ? card('lockedKickoff', { gw: pin.gw, kickoff: dayAndTime(pin.kickoffMs) })
+          : card('lockedNoKickoff', { gw: pin.gw });
+      return { title, subtitle, action: 'viewPicks', actionLabel };
     }
-    case 'comingSoon':
-      return { title: `Gameweek ${pin.nextGw} coming soon`, subtitle: lastWeek(pin.gw), action: 'roundUp', actionLabel: 'View the round-up' };
-    case 'ready':
-      return { title: `Gameweek ${pin.nextGw} is here`, subtitle: lastWeek(pin.gw), action: 'moveOn', actionLabel: `Move to Gameweek ${pin.nextGw}` };
+    case 'comingSoon': {
+      const { title, subtitle, actionLabel } = card('comingSoon', { nextGw: pin.nextGw, lastWeek: lastWeek(pin.gw) });
+      return { title, subtitle, action: 'roundUp', actionLabel };
+    }
+    case 'ready': {
+      const { title, subtitle, actionLabel } = card('ready', { nextGw: pin.nextGw, lastWeek: lastWeek(pin.gw) });
+      return { title, subtitle, action: 'moveOn', actionLabel };
+    }
   }
 }
