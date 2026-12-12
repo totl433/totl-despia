@@ -1,0 +1,693 @@
+{
+  "version": 1,
+  "cards": {
+    "X01": {
+      "name": "Pinned gameweek card",
+      "when": "Pinned at the top of the Game Centre. One state at a time, following the gameweek. Only the first variant of each slot is used.",
+      "slots": {
+        "predict": {
+          "when": "Predictions are due and you haven't submitted",
+          "vars": { "closes": "The closes line below, e.g. \"Gameweek 9: Closes in 2h 30m\"" },
+          "variants": [{ "title": "Don't miss the deadline!", "line": "{closes}", "button": "Submit your Predictions" }]
+        },
+        "closesNoDeadline": {
+          "when": "Predict state, the deadline isn't known yet",
+          "vars": { "gw": "Gameweek number" },
+          "variants": [{ "line": "Gameweek {gw}: Predictions open" }]
+        },
+        "closesPassed": {
+          "when": "Predict state, the deadline has just passed",
+          "vars": { "gw": "Gameweek number" },
+          "variants": [{ "line": "Gameweek {gw}: Deadline passed" }]
+        },
+        "closesIn": {
+          "when": "Predict state, counting down to the deadline",
+          "vars": { "gw": "Gameweek number", "span": "Time left, e.g. 2d 3h, 2h 30m or 10m" },
+          "variants": [{ "line": "Gameweek {gw}: Closes in {span}" }]
+        },
+        "missedKickoff": {
+          "when": "The deadline passed without your Predictions, kick-off known",
+          "vars": { "gw": "Gameweek number", "kickoff": "Day and time, e.g. Saturday, 12:30" },
+          "variants": [{ "title": "Deadline passed", "line": "Gameweek {gw} kicks off at {kickoff}" }]
+        },
+        "missedNoKickoff": {
+          "when": "The deadline passed without your Predictions, kick-off not known",
+          "vars": { "gw": "Gameweek number" },
+          "variants": [{ "title": "Deadline passed", "line": "Gameweek {gw} kicks off soon" }]
+        },
+        "lockedStartingSoon": {
+          "when": "Predictions in, within 3 hours of the deadline. Shows a countdown",
+          "vars": { "gw": "Gameweek number" },
+          "variants": [{ "title": "You're in", "line": "Gameweek {gw} starting soon!", "button": "Your Predictions", "label": "FIRST TEAMS IN" }]
+        },
+        "lockedLeaguesMissing": {
+          "when": "Predictions in, still open, someone in your mini-leagues hasn't submitted",
+          "variants": [{ "title": "You're in", "line": "Make sure everybody in your Mini Leagues has made their predictions", "button": "See who's missing" }]
+        },
+        "lockedLeaguesAllIn": {
+          "when": "Predictions in, still open, everyone in your mini-leagues has submitted",
+          "variants": [{ "title": "You're in", "line": "Everyone in your Mini Leagues is in", "button": "Your Predictions" }]
+        },
+        "lockedOpen": {
+          "when": "Predictions in, still open, mini-leagues not known",
+          "variants": [{ "title": "You're in", "line": "Make sure everybody in your Mini Leagues has made their predictions", "button": "Your Predictions" }]
+        },
+        "lockedKickoff": {
+          "when": "Predictions locked, waiting for kick-off, kick-off known",
+          "vars": { "gw": "Gameweek number", "kickoff": "Day and time, e.g. Saturday, 12:30" },
+          "variants": [{ "title": "You're in", "line": "Gameweek {gw}: Kicks off {kickoff}", "button": "Your Predictions" }]
+        },
+        "lockedNoKickoff": {
+          "when": "Predictions locked, waiting for kick-off, kick-off not known",
+          "vars": { "gw": "Gameweek number" },
+          "variants": [{ "title": "You're in", "line": "Gameweek {gw}: Kicks off soon", "button": "Your Predictions" }]
+        },
+        "comingSoon": {
+          "when": "Gameweek finished, the next one isn't published yet",
+          "vars": { "nextGw": "Next gameweek number", "lastWeek": "The last week line below" },
+          "variants": [{ "title": "Gameweek {nextGw} coming soon", "line": "{lastWeek}", "button": "View the round-up" }]
+        },
+        "ready": {
+          "when": "The next gameweek is published and you haven't moved on",
+          "vars": { "nextGw": "Next gameweek number", "lastWeek": "The last week line below" },
+          "variants": [{ "title": "Gameweek {nextGw} is here", "line": "{lastWeek}", "button": "Move to Gameweek {nextGw}" }]
+        },
+        "lastWeekScore": {
+          "when": "Last week line, with your score",
+          "vars": { "gw": "Last gameweek number", "score": "Your score, e.g. 6/10" },
+          "variants": [{ "line": "Gameweek {gw}: {score}" }]
+        },
+        "lastWeekComplete": {
+          "when": "Last week line, score not known",
+          "vars": { "gw": "Last gameweek number" },
+          "variants": [{ "line": "Gameweek {gw} is complete" }]
+        }
+      }
+    },
+    "N01": {
+      "name": "Pinned card copy rotation (not built)",
+      "when": "Written for rotating the pinned card's copy. Not used in the app yet.",
+      "slots": {
+        "deadlineTitles": {
+          "when": "Predict state titles",
+          "variants": [{ "title": "Don't miss the deadline!" }, { "title": "Get your Predictions in" }, { "title": "Deadline Friday, 18:00" }]
+        },
+        "youreInOpen": {
+          "when": "Predictions in, still open",
+          "variants": [
+            { "title": "You're in", "line": "Make sure everybody in your Mini Leagues has made their Predictions" },
+            { "title": "You're in", "line": "Your Mini Leagues are still waiting on a few Predictions" },
+            { "title": "Locked in", "line": "Nudge your Mini Leagues — there's still time" }
+          ]
+        },
+        "youreInSoon": {
+          "when": "Predictions in, the gameweek is about to start",
+          "vars": { "gw": "Gameweek number" },
+          "variants": [
+            { "title": "You're in", "line": "Gameweek {gw} starting soon!" },
+            { "title": "You're in", "line": "First teams are nearly out" },
+            { "title": "Locked in", "line": "Gameweek {gw} is almost here" }
+          ]
+        },
+        "comingSoon": {
+          "when": "Gameweek finished, the next one isn't published yet",
+          "vars": { "nextGw": "Next gameweek number", "lastLine": "The last week line" },
+          "variants": [
+            { "title": "Gameweek {nextGw} coming soon", "line": "{lastLine}" },
+            { "title": "Gameweek {nextGw} is on the way", "line": "{lastLine}" },
+            { "title": "Next up, Gameweek {nextGw}", "line": "{lastLine}" }
+          ]
+        },
+        "nextGwHere": {
+          "when": "The next gameweek is published",
+          "vars": { "nextGw": "Next gameweek number", "lastLine": "The last week line" },
+          "variants": [
+            { "title": "Gameweek {nextGw} is here", "line": "{lastLine}" },
+            { "title": "Gameweek {nextGw} is ready", "line": "{lastLine}" },
+            { "title": "Time for Gameweek {nextGw}", "line": "{lastLine}" }
+          ]
+        }
+      }
+    },
+    "N02": {
+      "name": "Invite pin copy rotation (not built)",
+      "when": "Written for the mini-league invite pin. Not used in the app yet.",
+      "slots": {
+        "default": {
+          "vars": { "league": "Mini-league name" },
+          "variants": [
+            { "title": "Mini-leagues", "line": "You've been invited to {league}" },
+            { "title": "Mini-leagues", "line": "{league} wants you in" },
+            { "title": "Mini-leagues", "line": "You've got an invite. {league}." }
+          ]
+        }
+      }
+    },
+    "N03": {
+      "name": "Line-up copy bank (not built)",
+      "when": "Written for the line-up card. Not used in the app yet.",
+      "slots": {
+        "default": {
+          "vars": { "team": "Team name" },
+          "variants": [
+            { "title": "Line-up", "line": "Players are backing {team} for the win." },
+            { "title": "Line-up", "line": "Teams are out. {team}, and it's not even close." },
+            { "title": "Line-up", "line": "Teams are out. Tight one. {team}, just about." }
+          ]
+        }
+      }
+    },
+    "N04": {
+      "name": "Mini-leagues snapshot headlines (not built)",
+      "when": "Written for a mini-leagues snapshot card. Not used in the app yet.",
+      "slots": {
+        "default": {
+          "vars": { "line": "The snapshot line" },
+          "variants": [
+            { "title": "Mini-leagues", "line": "{line}" },
+            { "title": "Mini-leagues", "line": "{line}" },
+            { "title": "Mini-leagues", "line": "{line}" }
+          ]
+        }
+      }
+    },
+    "M01": {
+      "name": "Starting soon",
+      "when": "Shown through prediction week until Here We Go can land. Can sit in the feed for days, so the copy has to work days out.",
+      "slots": {
+        "withFirstMatch": {
+          "when": "The first fixture is known",
+          "vars": { "gw": "Gameweek number", "when": "today, tomorrow or a weekday", "match": "e.g. Arsenal v Bournemouth", "time": "Kick-off time, e.g. 12:30" },
+          "variants": [
+            { "title": "Gameweek {gw} kicks off {when}", "line": "First up, {match} at {time}." },
+            { "title": "Gameweek {gw} is coming", "line": "{match} gets us going {when} at {time}." },
+            { "title": "Next up, Gameweek {gw}", "line": "{match} kicks it off {when} at {time}." }
+          ]
+        },
+        "noFirstMatch": {
+          "when": "No fixture data yet",
+          "vars": { "gw": "Gameweek number" },
+          "variants": [
+            { "title": "Gameweek {gw} is coming", "line": "Picks lock 75 minutes before the first kick-off." },
+            { "title": "Next up, Gameweek {gw}", "line": "Picks lock 75 minutes before the first kick-off." }
+          ]
+        }
+      }
+    },
+    "M02": {
+      "name": "Here We Go",
+      "when": "At the predictions deadline, 75 minutes before the first kick-off. One per gameweek. Marks Predictions locking and the gameweek starting.",
+      "slots": {
+        "withFirstMatch": {
+          "when": "The first fixture is known",
+          "vars": { "gw": "Gameweek number", "match": "e.g. Arsenal v Bournemouth", "time": "Kick-off time, e.g. 12:30" },
+          "variants": [
+            { "title": "Gameweek {gw}, Here We Go!", "line": "Picks are locked. {match} gets us going at {time}." },
+            { "title": "Gameweek {gw}, Here We Go!", "line": "Picks are locked. {match} gets us going at {time}." },
+            { "title": "Here We Go!", "line": "Picks are locked. {match} gets us going at {time}." }
+          ]
+        },
+        "noFirstMatch": {
+          "when": "No fixture data",
+          "vars": { "gw": "Gameweek number" },
+          "variants": [
+            { "title": "Gameweek {gw}, Here We Go!", "line": "Picks are locked. Time to see who called it." },
+            { "title": "Gameweek {gw}, Here We Go!", "line": "Picks are locked. Time to see who called it." },
+            { "title": "Here We Go!", "line": "Picks are locked. Time to see who called it." }
+          ]
+        }
+      }
+    },
+    "M05": {
+      "name": "Kick-off",
+      "when": "When a match kicks off.",
+      "slots": {
+        "default": {
+          "vars": { "match": "e.g. Arsenal v Chelsea" },
+          "variants": [
+            { "title": "We're off", "line": "{match}. Let's get the conversation started — add a comment below." },
+            { "title": "We're off", "line": "{match}. Say something. Comments are open." },
+            { "title": "Kick-off", "line": "{match} is live. Get in the comments." }
+          ]
+        }
+      }
+    },
+    "M06": {
+      "name": "Goal",
+      "when": "When a goal goes in. Personal line, depending on your Prediction.",
+      "slots": {
+        "right": {
+          "when": "The goal helps your Prediction",
+          "variants": [
+            { "title": "Goal!!", "line": "Going your way" },
+            { "title": "Goal!!", "line": "Still with you" },
+            { "title": "Goal!!", "line": "Your Prediction is looking good" }
+          ]
+        },
+        "wrong": {
+          "when": "The goal hurts your Prediction",
+          "variants": [
+            { "title": "Goal!!", "line": "That's gone against you" },
+            { "title": "Goal!!", "line": "Not your goal" },
+            { "title": "Goal!!", "line": "This one's drifting away" }
+          ]
+        }
+      }
+    },
+    "M07": {
+      "name": "Goal ruled out",
+      "when": "When VAR rules a goal out.",
+      "slots": {
+        "right": {
+          "when": "Your Prediction is back on",
+          "variants": [
+            { "title": "Goal ruled out", "line": "VAR's just done you a favour." },
+            { "title": "Goal ruled out", "line": "Still with you. VAR wiped that." },
+            { "title": "Goal ruled out", "line": "That one wasn't standing. Your call is back on." }
+          ]
+        },
+        "wrong": {
+          "when": "You lost a goal you needed",
+          "variants": [
+            { "title": "Goal ruled out", "line": "That was yours. VAR's had a word." },
+            { "title": "Goal ruled out", "line": "Unlucky. Goal's gone." },
+            { "title": "Goal ruled out", "line": "VAR's taken that off you." }
+          ]
+        }
+      }
+    },
+    "M08": {
+      "name": "Half-time",
+      "when": "At half-time.",
+      "slots": {
+        "right": {
+          "when": "The score matches your Prediction",
+          "variants": [
+            { "title": "Half-time", "line": "Still with you" },
+            { "title": "Half-time", "line": "Holding at the break" },
+            { "title": "Half-time", "line": "Your call is still on" }
+          ]
+        },
+        "wrong": {
+          "when": "The score doesn't match your Prediction",
+          "variants": [
+            { "title": "Half-time", "line": "Not your scoreline at the break" },
+            { "title": "Half-time", "line": "Against you at half-time" },
+            { "title": "Half-time", "line": "Your Prediction is off at the break" }
+          ]
+        }
+      }
+    },
+    "M09": {
+      "name": "Second half",
+      "when": "When the second half starts.",
+      "slots": {
+        "right": {
+          "when": "The score matches your Prediction",
+          "variants": [
+            { "title": "Second half", "line": "They're back. Still with you." },
+            { "title": "Second half", "line": "Here we go again. Your call is still on." },
+            { "title": "Second half", "line": "Back out. Plenty of time — you're in front." }
+          ]
+        },
+        "wrong": {
+          "when": "The score doesn't match your Prediction",
+          "variants": [
+            { "title": "Second half", "line": "They're back. Time to turn this." },
+            { "title": "Second half", "line": "Here we go again. You need something here." },
+            { "title": "Second half", "line": "Back out. Not your game yet." }
+          ]
+        }
+      }
+    },
+    "M10": {
+      "name": "Full-time",
+      "when": "At full-time.",
+      "slots": {
+        "right": {
+          "when": "You called it",
+          "variants": [
+            { "title": "Full-time!!", "line": "You had it" },
+            { "title": "Full-time!!", "line": "Called it. On to the next." },
+            { "title": "Full-time!!", "line": "That one is yours" }
+          ]
+        },
+        "wrong": {
+          "when": "You didn't",
+          "variants": [
+            { "title": "Full-time!!", "line": "Didn't go your way" },
+            { "title": "Full-time!!", "line": "So close" },
+            { "title": "Full-time!!", "line": "Not this one" }
+          ]
+        }
+      }
+    },
+    "D01": {
+      "name": "Fixtures",
+      "when": "When a gameweek's fixtures are published.",
+      "slots": {
+        "default": {
+          "vars": { "gw": "Gameweek number" },
+          "variants": [
+            { "title": "Gameweek {gw} fixtures", "line": "The games are in." },
+            { "title": "Gameweek {gw} fixtures", "line": "Here's who plays." },
+            { "title": "Gameweek {gw} fixtures", "line": "New fixtures. Get your Predictions in." }
+          ]
+        }
+      }
+    },
+    "D02": {
+      "name": "Score sheet",
+      "when": "After the gameweek. Your ten Predictions against the results. The verdict slots use only their first variant.",
+      "slots": {
+        "default": {
+          "variants": [
+            { "title": "Score Sheet", "line": "Your ten Predictions vs results" },
+            { "title": "Score Sheet", "line": "Here's how your Predictions landed" },
+            { "title": "Score Sheet", "line": "Ten Predictions. Ten results." }
+          ]
+        },
+        "verdictPerfect": { "when": "Every Prediction right", "variants": [{ "line": "Perfect gameweek!" }] },
+        "verdictZero": { "when": "None right", "variants": [{ "line": "One to forget" }] },
+        "verdictNearPerfect": { "when": "9 out of 10, or one short of all", "variants": [{ "line": "So close to perfection!" }] },
+        "verdictGreat": { "when": "8 out of 10", "variants": [{ "line": "Great gameweek!" }] },
+        "verdictSolid": { "when": "6 or 7 out of 10", "variants": [{ "line": "Solid performance" }] },
+        "verdictNotBad": { "when": "5 out of 10", "variants": [{ "line": "Not bad!" }] },
+        "verdictBetterLuck": { "when": "3 or 4 out of 10", "variants": [{ "line": "Better luck next week" }] },
+        "verdictTough": { "when": "1 or 2 out of 10", "variants": [{ "line": "Tough gameweek" }] }
+      }
+    },
+    "D03": {
+      "name": "Everyone has predicted",
+      "when": "When everyone in a mini-league has submitted. The league name is the title.",
+      "slots": {
+        "default": {
+          "vars": { "league": "Mini-league name" },
+          "variants": [
+            { "title": "{league}", "line": "Everyone has their Predictions in." },
+            { "title": "{league}", "line": "That's everyone. Predictions are in." },
+            { "title": "{league}", "line": "Fully in. Everybody's predicted." }
+          ]
+        }
+      }
+    },
+    "D04": {
+      "name": "Player joined",
+      "when": "When someone joins a mini-league. The league name is the title, so the line leaves it out.",
+      "slots": {
+        "default": {
+          "vars": { "name": "Player name", "league": "Mini-league name" },
+          "variants": [
+            { "title": "{league}", "line": "{name} has joined" },
+            { "title": "{league}", "line": "{name}'s in" },
+            { "title": "{league}", "line": "New face: {name} just joined" }
+          ]
+        }
+      }
+    },
+    "D05": {
+      "name": "Good luck shout-out",
+      "when": "Before the last game of the gameweek, for players on nine out of nine.",
+      "slots": {
+        "many": {
+          "when": "Lots of players are on nine",
+          "variants": [
+            { "title": "Good luck", "line": "Many players are on a nine going into the final game. Good luck!" },
+            { "title": "Good luck", "line": "A lot of you are on nine. One game left. Good luck!" },
+            { "title": "Good luck", "line": "Plenty of players are one result from a ten. Don't blow it." }
+          ]
+        },
+        "namedPlural": {
+          "when": "A few named players, or one name that reads as plural",
+          "vars": { "names": "Player names, e.g. Adam V and Jof" },
+          "variants": [
+            { "title": "Good luck", "line": "{names} are on a nine going into the final game. Good luck!" },
+            { "title": "Good luck", "line": "Nine out of nine for {names}. One game left. Good luck!" },
+            { "title": "Good luck", "line": "{names} are one result from a ten. Don't blow it." }
+          ]
+        },
+        "namedOne": {
+          "when": "One named player",
+          "vars": { "names": "Player name" },
+          "variants": [
+            { "title": "Good luck", "line": "{names} is on a nine going into the final game. Good luck!" },
+            { "title": "Good luck", "line": "Nine out of nine for {names}. One game left. Good luck!" },
+            { "title": "Good luck", "line": "{names} is one result from a ten. Don't blow it." }
+          ]
+        }
+      }
+    },
+    "D06": {
+      "name": "Gameweek winners shout-out",
+      "when": "The morning after the gameweek finishes.",
+      "slots": {
+        "default": {
+          "vars": { "names": "Winner names" },
+          "variants": [
+            { "title": "Game week shout out", "line": "Shout out to {names} who won this game week." },
+            { "title": "Game week shout out", "line": "Game week belongs to {names}." },
+            { "title": "Game week shout out", "line": "Hats off to {names} — this week's winners." }
+          ]
+        }
+      }
+    },
+    "D07": {
+      "name": "Monthly winners shout-out",
+      "when": "After the gameweek that closes a month.",
+      "slots": {
+        "default": {
+          "vars": { "names": "Winner names" },
+          "variants": [
+            { "title": "Monthly shout out", "line": "Shout out to {names} who won this month." },
+            { "title": "Monthly shout out", "line": "{names} own this month." },
+            { "title": "Monthly shout out", "line": "Monthly honours: {names}." }
+          ]
+        }
+      }
+    },
+    "D08": {
+      "name": "Season winners shout-out",
+      "when": "After the last gameweek of the season.",
+      "slots": {
+        "default": {
+          "vars": { "names": "Winner names" },
+          "variants": [
+            { "title": "Season shout out", "line": "Shout out to {names} who won the overall season." },
+            { "title": "Season shout out", "line": "{names} take the season." },
+            { "title": "Season shout out", "line": "Season done. {names} are top of the league." }
+          ]
+        }
+      }
+    },
+    "D09": {
+      "name": "Midweek monthly leader",
+      "when": "Tuesday 10:00 after a weekend gameweek, unless another shout-out has that day.",
+      "slots": {
+        "default": {
+          "vars": { "names": "Leader names" },
+          "variants": [
+            { "title": "Top of the table", "line": "{names}'s looking pretty at the top of the monthly table. Doing great!" },
+            { "title": "Top of the table", "line": "{names}'s topping the month. Keep going." },
+            { "title": "Top of the table", "line": "Monthly table: {names}'s out in front." }
+          ]
+        }
+      }
+    },
+    "D10": {
+      "name": "Midweek overall leader",
+      "when": "Wednesday 10:00 after a weekend gameweek, unless another shout-out has that day.",
+      "slots": {
+        "default": {
+          "vars": { "names": "Leader names" },
+          "variants": [
+            { "title": "Top of the table", "line": "{names}'s looking pretty at the top of the overall table. Doing great!" },
+            { "title": "Top of the table", "line": "{names}'s sitting pretty overall." },
+            { "title": "Top of the table", "line": "Overall table: {names}'s the one to catch." }
+          ]
+        }
+      }
+    },
+    "P01": {
+      "name": "Daily winners (yesterday's)",
+      "when": "The morning after a Players daily game.",
+      "slots": {
+        "one": {
+          "when": "One winner",
+          "vars": { "names": "Winner name" },
+          "variants": [
+            { "title": "Yesterday's winner", "line": "Yesterday's winner was {names}." },
+            { "title": "Yesterday's winner", "line": "{names} won yesterday's Players." },
+            { "title": "Yesterday's winner", "line": "Yesterday belonged to {names}." }
+          ]
+        },
+        "many": {
+          "when": "More than one winner",
+          "vars": { "names": "Winner names" },
+          "variants": [
+            { "title": "Yesterday's winners", "line": "Yesterday's winners were {names}." },
+            { "title": "Yesterday's winners", "line": "{names} won yesterday's Players." },
+            { "title": "Yesterday's winners", "line": "Yesterday belonged to {names}." }
+          ]
+        }
+      }
+    },
+    "P02": {
+      "name": "Weekly winners (this week's)",
+      "when": "At the end of a Players week.",
+      "slots": {
+        "one": {
+          "when": "One winner",
+          "vars": { "names": "Winner name" },
+          "variants": [
+            { "title": "This week's winner", "line": "This week's winner was {names}." },
+            { "title": "This week's winner", "line": "{names} takes the Players week." },
+            { "title": "This week's winner", "line": "Weekly honours: {names}." }
+          ]
+        },
+        "many": {
+          "when": "More than one winner",
+          "vars": { "names": "Winner names" },
+          "variants": [
+            { "title": "This week's winners", "line": "This week's winners were {names}." },
+            { "title": "This week's winners", "line": "{names} take the Players week." },
+            { "title": "This week's winners", "line": "Weekly honours: {names}." }
+          ]
+        }
+      }
+    },
+    "P03": {
+      "name": "Monthly winners (this month's)",
+      "when": "At the end of a Players month.",
+      "slots": {
+        "one": {
+          "when": "One winner",
+          "vars": { "names": "Winner name" },
+          "variants": [
+            { "title": "This month's winner", "line": "This month's winner was {names}." },
+            { "title": "This month's winner", "line": "{names} takes the Players month." },
+            { "title": "This month's winner", "line": "Monthly Players honours: {names}." }
+          ]
+        },
+        "many": {
+          "when": "More than one winner",
+          "vars": { "names": "Winner names" },
+          "variants": [
+            { "title": "This month's winners", "line": "This month's winners were {names}." },
+            { "title": "This month's winners", "line": "{names} take the Players month." },
+            { "title": "This month's winners", "line": "Monthly Players honours: {names}." }
+          ]
+        }
+      }
+    },
+    "P04": {
+      "name": "New game ready (8am)",
+      "when": "At 8am when a new Players game is up.",
+      "slots": {
+        "default": {
+          "variants": [
+            { "title": "The Players", "line": "New game ready for you." },
+            { "title": "The Players", "line": "Today's Players is up." },
+            { "title": "The Players", "line": "New Players game. Have a go." }
+          ]
+        }
+      }
+    },
+    "P05": {
+      "name": "Haven't played (8pm)",
+      "when": "At 8pm if you haven't played today's Players.",
+      "slots": {
+        "default": {
+          "variants": [
+            { "title": "The Players", "line": "You haven't played today's game yet." },
+            { "title": "The Players", "line": "Still time tonight. Today's Players is waiting." },
+            { "title": "The Players", "line": "Haven't had a go today? Players is still open." }
+          ]
+        }
+      }
+    },
+    "P06": {
+      "name": "Perfect 10 shout-out",
+      "when": "When someone scores 10/10 on today's Players.",
+      "slots": {
+        "default": {
+          "vars": { "name": "Player name" },
+          "variants": [
+            { "title": "A perfect 10 today", "line": "{name} scored a perfect 10 on today's Players." },
+            { "title": "A perfect 10 today", "line": "{name} just went 10/10 on Players." },
+            { "title": "A perfect 10 today", "line": "Perfect 10 for {name}. That's how you do it." }
+          ]
+        }
+      }
+    },
+    "S01": {
+      "name": "Draws this season",
+      "when": "A quiet-slot insight during prediction week. At most two insights per gameweek. The title is also the eyebrow.",
+      "slots": {
+        "default": {
+          "vars": { "pct": "Percentage of games drawn, a whole number" },
+          "variants": [
+            { "title": "Draws this season", "line": "Don't forget, {pct} percent of games this season are draws. Think about that when you're doing your Predictions." },
+            { "title": "Draws this season", "line": "{pct} percent of games this season are draws. Worth a look." },
+            { "title": "Draws this season", "line": "Draws are in play — {pct} percent this season. Don't ignore them." }
+          ]
+        }
+      }
+    },
+    "S02": {
+      "name": "Away wins this season",
+      "when": "A quiet-slot insight during prediction week. At most two insights per gameweek. The title is also the eyebrow.",
+      "slots": {
+        "default": {
+          "vars": { "pct": "Percentage of games won away, a whole number" },
+          "variants": [
+            { "title": "Away wins this season", "line": "Don't forget, {pct} percent of games this season are away wins." },
+            { "title": "Away wins this season", "line": "Away wins: {pct} percent this season. Not rare." },
+            { "title": "Away wins this season", "line": "Nearly a third of games this season go to the away side." }
+          ]
+        }
+      }
+    },
+    "S03": {
+      "name": "Most missed team",
+      "when": "A quiet-slot insight during prediction week. At most two insights per gameweek. The title is also the eyebrow.",
+      "slots": {
+        "default": {
+          "vars": { "team": "Team name", "pct": "Percentage who predict them right" },
+          "variants": [
+            { "title": "Most missed", "line": "{team} are currently the team most players get wrong this season. Only {pct}% of players predict them correctly." },
+            { "title": "Most missed", "line": "{team} are the trap this season. Only {pct}% get them right." },
+            { "title": "Most missed", "line": "Careful with {team}. Most people miss them — {pct}% right so far." }
+          ]
+        }
+      }
+    },
+    "S04": {
+      "name": "Easiest team",
+      "when": "A quiet-slot insight during prediction week. At most two insights per gameweek. The title is also the eyebrow.",
+      "slots": {
+        "default": {
+          "vars": { "team": "Team name", "pct": "Percentage who predict them right" },
+          "variants": [
+            { "title": "Easiest team", "line": "{team} are running as the easiest team this season so far. People get them right {pct}% of the time." },
+            { "title": "Easiest team", "line": "{team} are the banker this season. {pct}% of Predictions land." },
+            { "title": "Easiest team", "line": "If you're stuck, {team}. People get them right {pct}% of the time." }
+          ]
+        }
+      }
+    },
+    "S05": {
+      "name": "Last minute heroes",
+      "when": "A quiet-slot insight during prediction week. At most two insights per gameweek. The title is also the eyebrow.",
+      "slots": {
+        "default": {
+          "vars": { "team": "Team name" },
+          "variants": [
+            { "title": "Last minute heroes", "line": "{team} are the last minute heroes this season — they most often draw or win games at 90 plus minutes." },
+            { "title": "Last minute heroes", "line": "{team} keep nicking it at 90 plus this season." },
+            { "title": "Last minute heroes", "line": "Don't write {team} off. They win or draw late more than anyone." }
+          ]
+        }
+      }
+    }
+  }
+}
